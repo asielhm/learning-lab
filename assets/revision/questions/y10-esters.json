@@ -1,0 +1,854 @@
+{
+  "topicId": "y10-esters",
+  "title": "Esters: formulas and naming",
+  "categories": [
+    "Recognising ester structures",
+    "Naming esters",
+    "Writing ester structural formulas",
+    "Molecular formulas and carbon counts",
+    "Reading the alkyl part",
+    "Reading the alkanoate part"
+  ],
+  "questions": [
+    {
+      "id": "y10-esters-foundations-001",
+      "category": "Recognising ester structures",
+      "difficulty": "Foundation",
+      "prompt": "Which connected group identifies a simple ester?",
+      "options": [
+        "–C(=O)–O– joined to another carbon group.",
+        "A free OH⁻ ion.",
+        "A lone C=C double bond.",
+        "An isolated NH₂ group."
+      ],
+      "answer": 0,
+      "explanation": "An ester has a carbonyl carbon bonded to an oxygen bridge; the bridge connects to the alkyl part."
+    },
+    {
+      "id": "y10-esters-foundations-002",
+      "category": "Recognising ester structures",
+      "difficulty": "Foundation",
+      "prompt": "How many oxygen atoms are in the single ester group studied here?",
+      "options": [
+        "Zero",
+        "Two",
+        "One",
+        "Three"
+      ],
+      "answer": 1,
+      "explanation": "One oxygen is double-bonded to carbon, and the other is the single-bonded bridge."
+    },
+    {
+      "id": "y10-esters-foundations-003",
+      "category": "Recognising ester structures",
+      "difficulty": "Foundation",
+      "prompt": "What is a carbonyl group?",
+      "options": [
+        "O–H",
+        "C–C",
+        "C=O",
+        "C–H"
+      ],
+      "answer": 2,
+      "explanation": "The double line indicates a double bond between carbon and oxygen."
+    },
+    {
+      "id": "y10-esters-foundations-004",
+      "category": "Recognising ester structures",
+      "difficulty": "Foundation",
+      "prompt": "Which formula shows a simple ester?",
+      "options": [
+        "CH₃CH₂OH",
+        "CH₃COOH",
+        "CH₃CH₃",
+        "CH₃COOCH₃"
+      ],
+      "answer": 3,
+      "explanation": "Expand it as CH₃–C(=O)–O–CH₃ to see the ester link."
+    },
+    {
+      "id": "y10-esters-foundations-005",
+      "category": "Recognising ester structures",
+      "difficulty": "Foundation",
+      "prompt": "What distinguishes CH₃COOCH₃ from CH₃COOH structurally?",
+      "options": [
+        "The bridging oxygen is bonded to CH₃ rather than H.",
+        "It has no carbonyl.",
+        "It contains sodium.",
+        "Both have identical atom connections."
+      ],
+      "answer": 0,
+      "explanation": "The acid ends C(=O)–OH; the ester ends C(=O)–O–carbon group."
+    },
+    {
+      "id": "y10-esters-foundations-006",
+      "category": "Recognising ester structures",
+      "difficulty": "Foundation",
+      "prompt": "How many words are used in the simple ester names here?",
+      "options": [
+        "None",
+        "Two",
+        "One",
+        "Four"
+      ],
+      "answer": 1,
+      "explanation": "Write the alkyl name first and the alkanoate name second, such as methyl ethanoate."
+    },
+    {
+      "id": "y10-esters-foundations-007",
+      "category": "Recognising ester structures",
+      "difficulty": "Foundation",
+      "prompt": "Which part is written first in methyl ethanoate?",
+      "options": [
+        "The molecular formula.",
+        "The boiling point.",
+        "Methyl, the alkyl part attached through the single-bonded oxygen.",
+        "Ethanoate, the carbonyl-side part."
+      ],
+      "answer": 2,
+      "explanation": "Identify the oxygen bridge and read the carbon group on its non-carbonyl side."
+    },
+    {
+      "id": "y10-esters-foundations-008",
+      "category": "Recognising ester structures",
+      "difficulty": "Foundation",
+      "prompt": "Which ending identifies the second word of these ester names?",
+      "options": [
+        "–ol",
+        "–ene",
+        "–amine",
+        "–oate"
+      ],
+      "answer": 3,
+      "explanation": "Examples include methanoate, ethanoate, propanoate and butanoate."
+    },
+    {
+      "id": "y10-esters-foundations-009",
+      "category": "Recognising ester structures",
+      "difficulty": "Foundation",
+      "prompt": "What does the molecular formula of an ester show?",
+      "options": [
+        "Its total atom counts.",
+        "Which oxygen bond is double by itself.",
+        "The order of every bond.",
+        "Its volume in a bottle."
+      ],
+      "answer": 0,
+      "explanation": "Connectivity requires a structural formula, not only an atom count."
+    },
+    {
+      "id": "y10-esters-foundations-010",
+      "category": "Recognising ester structures",
+      "difficulty": "Foundation",
+      "prompt": "Can different ester structures share a molecular formula?",
+      "options": [
+        "Yes; because oxygen atoms are ignored.",
+        "Yes; the carbon atoms can be distributed differently on the two sides.",
+        "No; every molecular formula specifies one connection pattern.",
+        "No; esters contain no carbon."
+      ],
+      "answer": 1,
+      "explanation": "Methyl propanoate and ethyl ethanoate both have C₄H₈O₂ but different connections."
+    },
+    {
+      "id": "y10-esters-foundations-011",
+      "category": "Naming esters",
+      "difficulty": "Application",
+      "prompt": "Name the ester HCOOCH₃.",
+      "options": [
+        "methyl propanoate",
+        "methyl butanoate",
+        "methyl methanoate",
+        "methyl ethanoate"
+      ],
+      "answer": 2,
+      "explanation": "The oxygen-linked alkyl part has 1 carbons: methyl. The carbonyl-side part has 1 carbons, including C=O: methanoate. Write methyl methanoate."
+    },
+    {
+      "id": "y10-esters-foundations-012",
+      "category": "Naming esters",
+      "difficulty": "Application",
+      "prompt": "Name the ester CH₃COOCH₃.",
+      "options": [
+        "methyl methanoate",
+        "methyl propanoate",
+        "methyl butanoate",
+        "methyl ethanoate"
+      ],
+      "answer": 3,
+      "explanation": "The oxygen-linked alkyl part has 1 carbons: methyl. The carbonyl-side part has 2 carbons, including C=O: ethanoate. Write methyl ethanoate."
+    },
+    {
+      "id": "y10-esters-foundations-013",
+      "category": "Naming esters",
+      "difficulty": "Application",
+      "prompt": "Name the ester CH₃CH₂COOCH₃.",
+      "options": [
+        "methyl propanoate",
+        "methyl methanoate",
+        "methyl ethanoate",
+        "methyl butanoate"
+      ],
+      "answer": 0,
+      "explanation": "The oxygen-linked alkyl part has 1 carbons: methyl. The carbonyl-side part has 3 carbons, including C=O: propanoate. Write methyl propanoate."
+    },
+    {
+      "id": "y10-esters-foundations-014",
+      "category": "Naming esters",
+      "difficulty": "Application",
+      "prompt": "Name the ester CH₃CH₂CH₂COOCH₃.",
+      "options": [
+        "methyl propanoate",
+        "methyl butanoate",
+        "methyl methanoate",
+        "methyl ethanoate"
+      ],
+      "answer": 1,
+      "explanation": "The oxygen-linked alkyl part has 1 carbons: methyl. The carbonyl-side part has 4 carbons, including C=O: butanoate. Write methyl butanoate."
+    },
+    {
+      "id": "y10-esters-foundations-015",
+      "category": "Naming esters",
+      "difficulty": "Application",
+      "prompt": "Name the ester HCOOCH₂CH₃.",
+      "options": [
+        "methyl ethanoate",
+        "methyl propanoate",
+        "ethyl methanoate",
+        "methyl methanoate"
+      ],
+      "answer": 2,
+      "explanation": "The oxygen-linked alkyl part has 2 carbons: ethyl. The carbonyl-side part has 1 carbons, including C=O: methanoate. Write ethyl methanoate."
+    },
+    {
+      "id": "y10-esters-foundations-016",
+      "category": "Naming esters",
+      "difficulty": "Application",
+      "prompt": "Name the ester CH₃COOCH₂CH₃.",
+      "options": [
+        "methyl methanoate",
+        "methyl ethanoate",
+        "methyl propanoate",
+        "ethyl ethanoate"
+      ],
+      "answer": 3,
+      "explanation": "The oxygen-linked alkyl part has 2 carbons: ethyl. The carbonyl-side part has 2 carbons, including C=O: ethanoate. Write ethyl ethanoate."
+    },
+    {
+      "id": "y10-esters-foundations-017",
+      "category": "Naming esters",
+      "difficulty": "Application",
+      "prompt": "Name the ester CH₃CH₂COOCH₂CH₃.",
+      "options": [
+        "ethyl propanoate",
+        "methyl methanoate",
+        "methyl ethanoate",
+        "methyl propanoate"
+      ],
+      "answer": 0,
+      "explanation": "The oxygen-linked alkyl part has 2 carbons: ethyl. The carbonyl-side part has 3 carbons, including C=O: propanoate. Write ethyl propanoate."
+    },
+    {
+      "id": "y10-esters-foundations-018",
+      "category": "Naming esters",
+      "difficulty": "Application",
+      "prompt": "Name the ester CH₃CH₂CH₂COOCH₂CH₃.",
+      "options": [
+        "methyl propanoate",
+        "ethyl butanoate",
+        "methyl methanoate",
+        "methyl ethanoate"
+      ],
+      "answer": 1,
+      "explanation": "The oxygen-linked alkyl part has 2 carbons: ethyl. The carbonyl-side part has 4 carbons, including C=O: butanoate. Write ethyl butanoate."
+    },
+    {
+      "id": "y10-esters-foundations-019",
+      "category": "Naming esters",
+      "difficulty": "Application",
+      "prompt": "Name the ester HCOOCH₂CH₂CH₃.",
+      "options": [
+        "methyl ethanoate",
+        "methyl propanoate",
+        "propyl methanoate",
+        "methyl methanoate"
+      ],
+      "answer": 2,
+      "explanation": "The oxygen-linked alkyl part has 3 carbons: propyl. The carbonyl-side part has 1 carbons, including C=O: methanoate. Write propyl methanoate."
+    },
+    {
+      "id": "y10-esters-foundations-020",
+      "category": "Naming esters",
+      "difficulty": "Application",
+      "prompt": "Name the ester CH₃COOCH₂CH₂CH₃.",
+      "options": [
+        "methyl methanoate",
+        "methyl ethanoate",
+        "methyl propanoate",
+        "propyl ethanoate"
+      ],
+      "answer": 3,
+      "explanation": "The oxygen-linked alkyl part has 3 carbons: propyl. The carbonyl-side part has 2 carbons, including C=O: ethanoate. Write propyl ethanoate."
+    },
+    {
+      "id": "y10-esters-foundations-021",
+      "category": "Writing ester structural formulas",
+      "difficulty": "Application",
+      "prompt": "Choose the condensed structural formula of methyl methanoate.",
+      "options": [
+        "HCOOCH₃",
+        "CH₃COOCH₃",
+        "CH₃CH₂COOCH₃",
+        "CH₃CH₂CH₂COOCH₃"
+      ],
+      "answer": 0,
+      "explanation": "methyl methanoate contains a methyl group bonded through O and a methanoate carbonyl-side part. The connected formula is HCOOCH₃."
+    },
+    {
+      "id": "y10-esters-foundations-022",
+      "category": "Writing ester structural formulas",
+      "difficulty": "Application",
+      "prompt": "Choose the condensed structural formula of methyl ethanoate.",
+      "options": [
+        "CH₃CH₂CH₂COOCH₃",
+        "CH₃COOCH₃",
+        "HCOOCH₃",
+        "CH₃CH₂COOCH₃"
+      ],
+      "answer": 1,
+      "explanation": "methyl ethanoate contains a methyl group bonded through O and a ethanoate carbonyl-side part. The connected formula is CH₃COOCH₃."
+    },
+    {
+      "id": "y10-esters-foundations-023",
+      "category": "Writing ester structural formulas",
+      "difficulty": "Application",
+      "prompt": "Choose the condensed structural formula of methyl propanoate.",
+      "options": [
+        "CH₃COOCH₃",
+        "CH₃CH₂CH₂COOCH₃",
+        "CH₃CH₂COOCH₃",
+        "HCOOCH₃"
+      ],
+      "answer": 2,
+      "explanation": "methyl propanoate contains a methyl group bonded through O and a propanoate carbonyl-side part. The connected formula is CH₃CH₂COOCH₃."
+    },
+    {
+      "id": "y10-esters-foundations-024",
+      "category": "Writing ester structural formulas",
+      "difficulty": "Application",
+      "prompt": "Choose the condensed structural formula of methyl butanoate.",
+      "options": [
+        "HCOOCH₃",
+        "CH₃COOCH₃",
+        "CH₃CH₂COOCH₃",
+        "CH₃CH₂CH₂COOCH₃"
+      ],
+      "answer": 3,
+      "explanation": "methyl butanoate contains a methyl group bonded through O and a butanoate carbonyl-side part. The connected formula is CH₃CH₂CH₂COOCH₃."
+    },
+    {
+      "id": "y10-esters-foundations-025",
+      "category": "Writing ester structural formulas",
+      "difficulty": "Application",
+      "prompt": "Choose the condensed structural formula of ethyl methanoate.",
+      "options": [
+        "HCOOCH₂CH₃",
+        "HCOOCH₃",
+        "CH₃COOCH₃",
+        "CH₃CH₂COOCH₃"
+      ],
+      "answer": 0,
+      "explanation": "ethyl methanoate contains a ethyl group bonded through O and a methanoate carbonyl-side part. The connected formula is HCOOCH₂CH₃."
+    },
+    {
+      "id": "y10-esters-foundations-026",
+      "category": "Writing ester structural formulas",
+      "difficulty": "Application",
+      "prompt": "Choose the condensed structural formula of ethyl ethanoate.",
+      "options": [
+        "CH₃CH₂COOCH₃",
+        "CH₃COOCH₂CH₃",
+        "HCOOCH₃",
+        "CH₃COOCH₃"
+      ],
+      "answer": 1,
+      "explanation": "ethyl ethanoate contains a ethyl group bonded through O and a ethanoate carbonyl-side part. The connected formula is CH₃COOCH₂CH₃."
+    },
+    {
+      "id": "y10-esters-foundations-027",
+      "category": "Writing ester structural formulas",
+      "difficulty": "Application",
+      "prompt": "Choose the condensed structural formula of ethyl propanoate.",
+      "options": [
+        "CH₃COOCH₃",
+        "CH₃CH₂COOCH₃",
+        "CH₃CH₂COOCH₂CH₃",
+        "HCOOCH₃"
+      ],
+      "answer": 2,
+      "explanation": "ethyl propanoate contains a ethyl group bonded through O and a propanoate carbonyl-side part. The connected formula is CH₃CH₂COOCH₂CH₃."
+    },
+    {
+      "id": "y10-esters-foundations-028",
+      "category": "Writing ester structural formulas",
+      "difficulty": "Application",
+      "prompt": "Choose the condensed structural formula of ethyl butanoate.",
+      "options": [
+        "HCOOCH₃",
+        "CH₃COOCH₃",
+        "CH₃CH₂COOCH₃",
+        "CH₃CH₂CH₂COOCH₂CH₃"
+      ],
+      "answer": 3,
+      "explanation": "ethyl butanoate contains a ethyl group bonded through O and a butanoate carbonyl-side part. The connected formula is CH₃CH₂CH₂COOCH₂CH₃."
+    },
+    {
+      "id": "y10-esters-foundations-029",
+      "category": "Writing ester structural formulas",
+      "difficulty": "Application",
+      "prompt": "Choose the condensed structural formula of propyl methanoate.",
+      "options": [
+        "HCOOCH₂CH₂CH₃",
+        "HCOOCH₃",
+        "CH₃COOCH₃",
+        "CH₃CH₂COOCH₃"
+      ],
+      "answer": 0,
+      "explanation": "propyl methanoate contains a propyl group bonded through O and a methanoate carbonyl-side part. The connected formula is HCOOCH₂CH₂CH₃."
+    },
+    {
+      "id": "y10-esters-foundations-030",
+      "category": "Writing ester structural formulas",
+      "difficulty": "Application",
+      "prompt": "Choose the condensed structural formula of propyl ethanoate.",
+      "options": [
+        "CH₃CH₂COOCH₃",
+        "CH₃COOCH₂CH₂CH₃",
+        "HCOOCH₃",
+        "CH₃COOCH₃"
+      ],
+      "answer": 1,
+      "explanation": "propyl ethanoate contains a propyl group bonded through O and a ethanoate carbonyl-side part. The connected formula is CH₃COOCH₂CH₂CH₃."
+    },
+    {
+      "id": "y10-esters-foundations-031",
+      "category": "Molecular formulas and carbon counts",
+      "difficulty": "Challenge",
+      "prompt": "What is the molecular formula of HCOOCH₃ (methyl methanoate)?",
+      "options": [
+        "C₄H₈O₂",
+        "C₅H₁₀O₂",
+        "C₂H₄O₂",
+        "C₃H₆O₂"
+      ],
+      "answer": 2,
+      "explanation": "Count 1 + 1 = 2 carbons and both oxygen atoms. Expanding the condensed groups gives C₂H₄O₂. These examples are saturated, acyclic esters with one ester group."
+    },
+    {
+      "id": "y10-esters-foundations-032",
+      "category": "Molecular formulas and carbon counts",
+      "difficulty": "Application",
+      "prompt": "What is the molecular formula of CH₃COOCH₃ (methyl ethanoate)?",
+      "options": [
+        "C₂H₄O₂",
+        "C₄H₈O₂",
+        "C₅H₁₀O₂",
+        "C₃H₆O₂"
+      ],
+      "answer": 3,
+      "explanation": "Count 2 + 1 = 3 carbons and both oxygen atoms. Expanding the condensed groups gives C₃H₆O₂. These examples are saturated, acyclic esters with one ester group."
+    },
+    {
+      "id": "y10-esters-foundations-033",
+      "category": "Molecular formulas and carbon counts",
+      "difficulty": "Application",
+      "prompt": "What is the molecular formula of CH₃CH₂COOCH₃ (methyl propanoate)?",
+      "options": [
+        "C₄H₈O₂",
+        "C₂H₄O₂",
+        "C₃H₆O₂",
+        "C₅H₁₀O₂"
+      ],
+      "answer": 0,
+      "explanation": "Count 3 + 1 = 4 carbons and both oxygen atoms. Expanding the condensed groups gives C₄H₈O₂. These examples are saturated, acyclic esters with one ester group."
+    },
+    {
+      "id": "y10-esters-foundations-034",
+      "category": "Molecular formulas and carbon counts",
+      "difficulty": "Challenge",
+      "prompt": "What is the molecular formula of CH₃CH₂CH₂COOCH₃ (methyl butanoate)?",
+      "options": [
+        "C₄H₈O₂",
+        "C₅H₁₀O₂",
+        "C₂H₄O₂",
+        "C₃H₆O₂"
+      ],
+      "answer": 1,
+      "explanation": "Count 4 + 1 = 5 carbons and both oxygen atoms. Expanding the condensed groups gives C₅H₁₀O₂. These examples are saturated, acyclic esters with one ester group."
+    },
+    {
+      "id": "y10-esters-foundations-035",
+      "category": "Molecular formulas and carbon counts",
+      "difficulty": "Application",
+      "prompt": "What is the molecular formula of HCOOCH₂CH₃ (ethyl methanoate)?",
+      "options": [
+        "C₄H₈O₂",
+        "C₅H₁₀O₂",
+        "C₃H₆O₂",
+        "C₂H₄O₂"
+      ],
+      "answer": 2,
+      "explanation": "Count 1 + 2 = 3 carbons and both oxygen atoms. Expanding the condensed groups gives C₃H₆O₂. These examples are saturated, acyclic esters with one ester group."
+    },
+    {
+      "id": "y10-esters-foundations-036",
+      "category": "Molecular formulas and carbon counts",
+      "difficulty": "Application",
+      "prompt": "What is the molecular formula of CH₃COOCH₂CH₃ (ethyl ethanoate)?",
+      "options": [
+        "C₂H₄O₂",
+        "C₃H₆O₂",
+        "C₅H₁₀O₂",
+        "C₄H₈O₂"
+      ],
+      "answer": 3,
+      "explanation": "Count 2 + 2 = 4 carbons and both oxygen atoms. Expanding the condensed groups gives C₄H₈O₂. These examples are saturated, acyclic esters with one ester group."
+    },
+    {
+      "id": "y10-esters-foundations-037",
+      "category": "Molecular formulas and carbon counts",
+      "difficulty": "Challenge",
+      "prompt": "What is the molecular formula of CH₃CH₂COOCH₂CH₃ (ethyl propanoate)?",
+      "options": [
+        "C₅H₁₀O₂",
+        "C₂H₄O₂",
+        "C₃H₆O₂",
+        "C₄H₈O₂"
+      ],
+      "answer": 0,
+      "explanation": "Count 3 + 2 = 5 carbons and both oxygen atoms. Expanding the condensed groups gives C₅H₁₀O₂. These examples are saturated, acyclic esters with one ester group."
+    },
+    {
+      "id": "y10-esters-foundations-038",
+      "category": "Molecular formulas and carbon counts",
+      "difficulty": "Application",
+      "prompt": "What is the molecular formula of CH₃CH₂CH₂COOCH₂CH₃ (ethyl butanoate)?",
+      "options": [
+        "C₄H₈O₂",
+        "C₆H₁₂O₂",
+        "C₂H₄O₂",
+        "C₃H₆O₂"
+      ],
+      "answer": 1,
+      "explanation": "Count 4 + 2 = 6 carbons and both oxygen atoms. Expanding the condensed groups gives C₆H₁₂O₂. These examples are saturated, acyclic esters with one ester group."
+    },
+    {
+      "id": "y10-esters-foundations-039",
+      "category": "Molecular formulas and carbon counts",
+      "difficulty": "Application",
+      "prompt": "What is the molecular formula of HCOOCH₂CH₂CH₃ (propyl methanoate)?",
+      "options": [
+        "C₃H₆O₂",
+        "C₅H₁₀O₂",
+        "C₄H₈O₂",
+        "C₂H₄O₂"
+      ],
+      "answer": 2,
+      "explanation": "Count 1 + 3 = 4 carbons and both oxygen atoms. Expanding the condensed groups gives C₄H₈O₂. These examples are saturated, acyclic esters with one ester group."
+    },
+    {
+      "id": "y10-esters-foundations-040",
+      "category": "Molecular formulas and carbon counts",
+      "difficulty": "Challenge",
+      "prompt": "What is the molecular formula of CH₃COOCH₂CH₂CH₃ (propyl ethanoate)?",
+      "options": [
+        "C₂H₄O₂",
+        "C₃H₆O₂",
+        "C₄H₈O₂",
+        "C₅H₁₀O₂"
+      ],
+      "answer": 3,
+      "explanation": "Count 2 + 3 = 5 carbons and both oxygen atoms. Expanding the condensed groups gives C₅H₁₀O₂. These examples are saturated, acyclic esters with one ester group."
+    },
+    {
+      "id": "y10-esters-foundations-041",
+      "category": "Reading the alkyl part",
+      "difficulty": "Foundation",
+      "prompt": "In HCOOCH₃, what is the alkyl part after the oxygen bridge?",
+      "options": [
+        "methyl",
+        "ethyl",
+        "propyl",
+        "butyl"
+      ],
+      "answer": 0,
+      "explanation": "The part attached to the single-bonded oxygen has 1 carbons, so the first name is methyl."
+    },
+    {
+      "id": "y10-esters-foundations-042",
+      "category": "Reading the alkyl part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃COOCH₃, what is the alkyl part after the oxygen bridge?",
+      "options": [
+        "butyl",
+        "methyl",
+        "ethyl",
+        "propyl"
+      ],
+      "answer": 1,
+      "explanation": "The part attached to the single-bonded oxygen has 1 carbons, so the first name is methyl."
+    },
+    {
+      "id": "y10-esters-foundations-043",
+      "category": "Reading the alkyl part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃CH₂COOCH₃, what is the alkyl part after the oxygen bridge?",
+      "options": [
+        "propyl",
+        "butyl",
+        "methyl",
+        "ethyl"
+      ],
+      "answer": 2,
+      "explanation": "The part attached to the single-bonded oxygen has 1 carbons, so the first name is methyl."
+    },
+    {
+      "id": "y10-esters-foundations-044",
+      "category": "Reading the alkyl part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃CH₂CH₂COOCH₃, what is the alkyl part after the oxygen bridge?",
+      "options": [
+        "ethyl",
+        "propyl",
+        "butyl",
+        "methyl"
+      ],
+      "answer": 3,
+      "explanation": "The part attached to the single-bonded oxygen has 1 carbons, so the first name is methyl."
+    },
+    {
+      "id": "y10-esters-foundations-045",
+      "category": "Reading the alkyl part",
+      "difficulty": "Foundation",
+      "prompt": "In HCOOCH₂CH₃, what is the alkyl part after the oxygen bridge?",
+      "options": [
+        "ethyl",
+        "methyl",
+        "propyl",
+        "butyl"
+      ],
+      "answer": 0,
+      "explanation": "The part attached to the single-bonded oxygen has 2 carbons, so the first name is ethyl."
+    },
+    {
+      "id": "y10-esters-foundations-046",
+      "category": "Reading the alkyl part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃COOCH₂CH₃, what is the alkyl part after the oxygen bridge?",
+      "options": [
+        "butyl",
+        "ethyl",
+        "methyl",
+        "propyl"
+      ],
+      "answer": 1,
+      "explanation": "The part attached to the single-bonded oxygen has 2 carbons, so the first name is ethyl."
+    },
+    {
+      "id": "y10-esters-foundations-047",
+      "category": "Reading the alkyl part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃CH₂COOCH₂CH₃, what is the alkyl part after the oxygen bridge?",
+      "options": [
+        "propyl",
+        "butyl",
+        "ethyl",
+        "methyl"
+      ],
+      "answer": 2,
+      "explanation": "The part attached to the single-bonded oxygen has 2 carbons, so the first name is ethyl."
+    },
+    {
+      "id": "y10-esters-foundations-048",
+      "category": "Reading the alkyl part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃CH₂CH₂COOCH₂CH₃, what is the alkyl part after the oxygen bridge?",
+      "options": [
+        "methyl",
+        "propyl",
+        "butyl",
+        "ethyl"
+      ],
+      "answer": 3,
+      "explanation": "The part attached to the single-bonded oxygen has 2 carbons, so the first name is ethyl."
+    },
+    {
+      "id": "y10-esters-foundations-049",
+      "category": "Reading the alkyl part",
+      "difficulty": "Foundation",
+      "prompt": "In HCOOCH₂CH₂CH₃, what is the alkyl part after the oxygen bridge?",
+      "options": [
+        "propyl",
+        "methyl",
+        "ethyl",
+        "butyl"
+      ],
+      "answer": 0,
+      "explanation": "The part attached to the single-bonded oxygen has 3 carbons, so the first name is propyl."
+    },
+    {
+      "id": "y10-esters-foundations-050",
+      "category": "Reading the alkyl part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃COOCH₂CH₂CH₃, what is the alkyl part after the oxygen bridge?",
+      "options": [
+        "butyl",
+        "propyl",
+        "methyl",
+        "ethyl"
+      ],
+      "answer": 1,
+      "explanation": "The part attached to the single-bonded oxygen has 3 carbons, so the first name is propyl."
+    },
+    {
+      "id": "y10-esters-foundations-051",
+      "category": "Reading the alkanoate part",
+      "difficulty": "Foundation",
+      "prompt": "In HCOOCH₃, what is the carbonyl-side alkanoate name?",
+      "options": [
+        "propanoate",
+        "butanoate",
+        "methanoate",
+        "ethanoate"
+      ],
+      "answer": 2,
+      "explanation": "Include the carbonyl carbon: there are 1 carbons on this side. This gives methanoate."
+    },
+    {
+      "id": "y10-esters-foundations-052",
+      "category": "Reading the alkanoate part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃COOCH₃, what is the carbonyl-side alkanoate name?",
+      "options": [
+        "methanoate",
+        "propanoate",
+        "butanoate",
+        "ethanoate"
+      ],
+      "answer": 3,
+      "explanation": "Include the carbonyl carbon: there are 2 carbons on this side. This gives ethanoate."
+    },
+    {
+      "id": "y10-esters-foundations-053",
+      "category": "Reading the alkanoate part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃CH₂COOCH₃, what is the carbonyl-side alkanoate name?",
+      "options": [
+        "propanoate",
+        "methanoate",
+        "ethanoate",
+        "butanoate"
+      ],
+      "answer": 0,
+      "explanation": "Include the carbonyl carbon: there are 3 carbons on this side. This gives propanoate."
+    },
+    {
+      "id": "y10-esters-foundations-054",
+      "category": "Reading the alkanoate part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃CH₂CH₂COOCH₃, what is the carbonyl-side alkanoate name?",
+      "options": [
+        "propanoate",
+        "butanoate",
+        "methanoate",
+        "ethanoate"
+      ],
+      "answer": 1,
+      "explanation": "Include the carbonyl carbon: there are 4 carbons on this side. This gives butanoate."
+    },
+    {
+      "id": "y10-esters-foundations-055",
+      "category": "Reading the alkanoate part",
+      "difficulty": "Foundation",
+      "prompt": "In HCOOCH₂CH₃, what is the carbonyl-side alkanoate name?",
+      "options": [
+        "propanoate",
+        "butanoate",
+        "methanoate",
+        "ethanoate"
+      ],
+      "answer": 2,
+      "explanation": "Include the carbonyl carbon: there are 1 carbons on this side. This gives methanoate."
+    },
+    {
+      "id": "y10-esters-foundations-056",
+      "category": "Reading the alkanoate part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃COOCH₂CH₃, what is the carbonyl-side alkanoate name?",
+      "options": [
+        "methanoate",
+        "propanoate",
+        "butanoate",
+        "ethanoate"
+      ],
+      "answer": 3,
+      "explanation": "Include the carbonyl carbon: there are 2 carbons on this side. This gives ethanoate."
+    },
+    {
+      "id": "y10-esters-foundations-057",
+      "category": "Reading the alkanoate part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃CH₂COOCH₂CH₃, what is the carbonyl-side alkanoate name?",
+      "options": [
+        "propanoate",
+        "methanoate",
+        "ethanoate",
+        "butanoate"
+      ],
+      "answer": 0,
+      "explanation": "Include the carbonyl carbon: there are 3 carbons on this side. This gives propanoate."
+    },
+    {
+      "id": "y10-esters-foundations-058",
+      "category": "Reading the alkanoate part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃CH₂CH₂COOCH₂CH₃, what is the carbonyl-side alkanoate name?",
+      "options": [
+        "propanoate",
+        "butanoate",
+        "methanoate",
+        "ethanoate"
+      ],
+      "answer": 1,
+      "explanation": "Include the carbonyl carbon: there are 4 carbons on this side. This gives butanoate."
+    },
+    {
+      "id": "y10-esters-foundations-059",
+      "category": "Reading the alkanoate part",
+      "difficulty": "Foundation",
+      "prompt": "In HCOOCH₂CH₂CH₃, what is the carbonyl-side alkanoate name?",
+      "options": [
+        "propanoate",
+        "butanoate",
+        "methanoate",
+        "ethanoate"
+      ],
+      "answer": 2,
+      "explanation": "Include the carbonyl carbon: there are 1 carbons on this side. This gives methanoate."
+    },
+    {
+      "id": "y10-esters-foundations-060",
+      "category": "Reading the alkanoate part",
+      "difficulty": "Foundation",
+      "prompt": "In CH₃COOCH₂CH₂CH₃, what is the carbonyl-side alkanoate name?",
+      "options": [
+        "methanoate",
+        "propanoate",
+        "butanoate",
+        "ethanoate"
+      ],
+      "answer": 3,
+      "explanation": "Include the carbonyl carbon: there are 2 carbons on this side. This gives ethanoate."
+    }
+  ]
+}

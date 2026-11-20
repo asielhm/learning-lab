@@ -1,7 +1,7 @@
 {
   "protocol": 3,
   "release": "all-courses-1",
-  "questionCount": 1640,
+  "questionCount": 1690,
   "banks": [
     {
       "topic": "algebra",
@@ -106,7 +106,14 @@
       "course": "Year 10 Chemistry",
       "title": "Alcohols and carboxylic acids",
       "questionCount": 60,
-      "signature": "180e0a1f2c7cfe8a87d6ae71da218c2d1776ba243758216d2afbd5fbe18e2765"
+      "signature": "60509a916db5db176b05d12f18f47751f5923179dc304d969662cd5d5abb5b26"
+    },
+    {
+      "topic": "y10-esters",
+      "course": "Year 10 Chemistry",
+      "title": "Esters: formulas and naming",
+      "questionCount": 60,
+      "signature": "465330fcac09964629bd08270eda1d3dc753e0de9dd637304bae67362f40cf8f"
     },
     {
       "topic": "y10-acids-bases",
@@ -133,8 +140,8 @@
       "topic": "y10-organic",
       "course": "Year 10 Chemistry",
       "title": "Organic Chemistry",
-      "questionCount": 80,
-      "signature": "23eb38f6ebce849038d0ccd2073ee5d2ff19f62b44184ba6c0c0d11ed1fef435"
+      "questionCount": 70,
+      "signature": "40df637061fb6dfce713cdeecb4639c78b8405963d23b77c5a802ccdde1e54eb"
     },
     {
       "topic": "y10-physics-electricity",

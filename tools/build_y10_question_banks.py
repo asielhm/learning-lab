@@ -389,3 +389,7 @@ for topic,bank in banks.items():
  for category in bank['categories']:assert sum(q['category']==category for q in bank['questions'])==10,(topic,category)
  (ROOT/'assets/revision/questions'/f'{topic}.json').write_text(json.dumps(bank,ensure_ascii=False,indent=2)+'\n')
  print(f'{topic}: 80 questions in eight areas')
+
+# Keep introductory alcohol/acid/ester revision in its dedicated banks.
+from build_organic_revision import apply
+apply()

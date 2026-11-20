@@ -28,7 +28,7 @@ const context=vm.createContext({console:{log:s=>logs.push(s),warn:()=>{}},
 });
 for(const file of ['QuestionBank.gs','Code.gs'])vm.runInContext(fs.readFileSync(path.join(root,'google-apps-script',file),'utf8'),context,{filename:file});
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'assets/records/banks.json'),'utf8'));
-assert.equal(manifest.banks.length,25);assert.equal(manifest.questionCount,1640);
+assert.equal(manifest.banks.length,26);assert.equal(manifest.questionCount,1690);
 assert.equal(JSON.stringify(context.RECORDING_MANIFEST_),JSON.stringify(manifest));
 for(const metadata of manifest.banks){
  const filename=metadata.topic==='circulatory-system'?'circulatory':metadata.topic==='breathing-system'?'breathing':metadata.topic;
@@ -163,11 +163,22 @@ for(const metadata of manifest.banks.filter(b=>!originalTopics.includes(b.topic)
 }
 const oneWrong={...payload(undefined,1,false,'Single Question Test','y10-physics-kinematics'),classroom:'10P',totalQuestions:1};context.saveAnswer_(oneWrong);
 const physicsSummary=context.getTeacherResults(token,{topic:'y10-physics-kinematics',classroom:['10P']});assert.equal(physicsSummary.total,2);assert.equal(physicsSummary.accuracy,67);assert.equal(physicsSummary.topicSummary[0].accuracy,67,'Aggregate accuracy is weighted by answer count');
-result=context.getTeacherResults(token,{});assert.equal(result.bankCount,25);assert.equal(result.questionCount,1640);assert.equal(result.courses.length,4);assert.equal(result.topics.length,25);assert(result.classes.includes('7N')&&result.classes.includes('10C')&&result.classes.includes('10P'));
+result=context.getTeacherResults(token,{});assert.equal(result.bankCount,26);assert.equal(result.questionCount,1690);assert.equal(result.courses.length,4);assert.equal(result.topics.length,26);assert(result.classes.includes('7N')&&result.classes.includes('10C')&&result.classes.includes('10P'));
 assert.equal(result.topicSummary.reduce((sum,group)=>sum+group.tests,0),result.total,'Overview includes the whole filtered selection, not just 50 rows');
 assert(result.topics.some(topic=>topic.value==='y10-physics-kinematics'&&topic.label==='Motion and projectiles'));
 const publicNonce=crypto.randomUUID(),publicCapabilities=context.doGet({parameter:{action:'capabilities',nonce:publicNonce}}).html;
 assert(publicCapabilities.includes('learning-lab-recording-capabilities'));assert(publicCapabilities.includes(publicNonce));assert(publicCapabilities.includes('all-courses-1'));assert(!publicCapabilities.includes('New Course Student'));assert(!publicCapabilities.includes(token));assert(!publicCapabilities.includes(password));assert.throws(()=>context.doGet({parameter:{action:'capabilities',nonce:'bad'}}),/Invalid capability/);
+// Separate introductory organic banks retain separate, server-scored dashboard marks.
+for(const topic of ['y10-alcohols-acids','y10-esters']){
+ const one={...payload(undefined,1,true,'Intro Student',topic),classroom:'10Intro',bankSignature:context.QUESTION_BANKS_[topic].signature};
+ assert.throws(()=>context.saveAnswer_({...one,bankSignature:'0'.repeat(64)}),/Update|bank|match/i);
+ assert.throws(()=>context.saveAnswer_({...one,classroom:' '}),/Required/);
+ assert.equal(context.saveAnswer_({...one,mode:'practice'}),false);
+ context.saveAnswer_(one);context.saveAnswer_(one);
+ context.saveAnswer_({...payload(one.sessionId,2,false,'Intro Student',topic),classroom:'10Intro',bankSignature:one.bankSignature});
+ const mark=context.getTeacherResults(token,{topic,classroom:'10Intro'});assert.equal(mark.total,1);assert.equal(mark.accuracy,50);assert.equal(mark.topicSummary[0].topic,topic);
+ assert.equal(context.getTeacherResults(token,{view:'answers',topic,classroom:'10Intro'}).total,2);
+}
 // Game recording has its own authenticated views and never changes test results.
 const testCount=context.getTeacherResults(token,{}).total;
 const gameManifest=JSON.parse(fs.readFileSync(path.join(root,'assets/records/games.json')));
@@ -255,4 +266,4 @@ const publicFunctions=[...source.matchAll(/^function (\w+)\(/gm)].map(match=>mat
 assert.deepEqual(publicFunctions,['doGet','doPost','getTeacherResults','loginTeacher','logoutTeacher','resetTeacherPassword','setupLearningLab']);
 assert.equal(context.doGet().name,'Dashboard');
 assert.equal(context.doGet().favicon,'https://asielhm.github.io/learning-lab/assets/brand/learning-lab-logo.png');
-console.log('Google records server: all 25 banks / 1,640 questions, class filters, dynamic course/topic choices, full-selection weighted summaries, public readiness metadata, bank signatures, protected reads, password rotation/logout/rate limit, authoritative scoring, partial quizzes, idempotent writes, summary repair, formula escaping and filtered pagination passed.');
+console.log('Google records server: all 26 banks / 1,690 questions, class filters, dynamic course/topic choices, full-selection weighted summaries, public readiness metadata, bank signatures, protected reads, password rotation/logout/rate limit, authoritative scoring, partial quizzes, idempotent writes, summary repair, formula escaping and filtered pagination passed.');

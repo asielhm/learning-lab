@@ -2,7 +2,7 @@
 var RECORDING_MANIFEST_ = {
   "protocol": 3,
   "release": "all-courses-1",
-  "questionCount": 1640,
+  "questionCount": 1690,
   "banks": [
     {
       "topic": "algebra",
@@ -107,7 +107,14 @@ var RECORDING_MANIFEST_ = {
       "course": "Year 10 Chemistry",
       "title": "Alcohols and carboxylic acids",
       "questionCount": 60,
-      "signature": "180e0a1f2c7cfe8a87d6ae71da218c2d1776ba243758216d2afbd5fbe18e2765"
+      "signature": "60509a916db5db176b05d12f18f47751f5923179dc304d969662cd5d5abb5b26"
+    },
+    {
+      "topic": "y10-esters",
+      "course": "Year 10 Chemistry",
+      "title": "Esters: formulas and naming",
+      "questionCount": 60,
+      "signature": "465330fcac09964629bd08270eda1d3dc753e0de9dd637304bae67362f40cf8f"
     },
     {
       "topic": "y10-acids-bases",
@@ -134,8 +141,8 @@ var RECORDING_MANIFEST_ = {
       "topic": "y10-organic",
       "course": "Year 10 Chemistry",
       "title": "Organic Chemistry",
-      "questionCount": 80,
-      "signature": "23eb38f6ebce849038d0ccd2073ee5d2ff19f62b44184ba6c0c0d11ed1fef435"
+      "questionCount": 70,
+      "signature": "40df637061fb6dfce713cdeecb4639c78b8405963d23b77c5a802ccdde1e54eb"
     },
     {
       "topic": "y10-physics-electricity",
@@ -11201,723 +11208,723 @@ var QUESTION_BANKS_ = {
   "y10-alcohols-acids": {
     "course": "Year 10 Chemistry",
     "questions": {
-      "y10-alcohols-acids-001": {
-        "prompt": "What does one line in the structural formulas represent?",
+      "y10-alcohols-acids-foundations-001": {
+        "prompt": "What is a functional group?",
         "category": "Reading structures and functional groups",
         "difficulty": "Foundation",
         "options": [
-          "One covalent bond, a shared pair of electrons.",
-          "One whole molecule.",
-          "One free proton.",
-          "A double bond with two shared pairs."
+          "A particular arrangement of atoms that gives a family characteristic properties.",
+          "The volume of a liquid.",
+          "The number of molecules in a bottle.",
+          "A name for any carbon chain."
         ],
         "answer": 0
       },
-      "y10-alcohols-acids-002": {
-        "prompt": "In CH₃, what does the subscript ₃ count?",
+      "y10-alcohols-acids-foundations-002": {
+        "prompt": "What does a molecular formula show?",
         "category": "Reading structures and functional groups",
         "difficulty": "Foundation",
         "options": [
-          "Three complete ethanol molecules.",
-          "Three hydrogen atoms attached to that carbon.",
-          "Three carbon atoms.",
-          "Three oxygen atoms."
+          "The order of laboratory steps.",
+          "The number of atoms of each element in a molecule.",
+          "All bond positions.",
+          "The liquid concentration."
         ],
         "answer": 1
       },
-      "y10-alcohols-acids-003": {
-        "prompt": "What is the total molecular formula of CH₃–CH₂–OH?",
-        "category": "Reading structures and functional groups",
-        "difficulty": "Application",
-        "options": [
-          "CH₆O₂",
-          "C₃H₆O",
-          "C₂H₆O",
-          "C₂H₅O"
-        ],
-        "answer": 2
-      },
-      "y10-alcohols-acids-004": {
-        "prompt": "Which group identifies the simple alcohols studied here?",
+      "y10-alcohols-acids-foundations-003": {
+        "prompt": "What does a condensed structural formula add?",
         "category": "Reading structures and functional groups",
         "difficulty": "Foundation",
         "options": [
-          "Any O and H anywhere in a molecule.",
-          "Only a C=O group.",
-          "A free hydroxide ion OH⁻.",
-          "A bonded –OH on a saturated carbon, outside a carboxyl group."
+          "The temperature of a molecule.",
+          "The volume of water.",
+          "How atoms are connected in groups.",
+          "Only the mass of the sample."
+        ],
+        "answer": 2
+      },
+      "y10-alcohols-acids-foundations-004": {
+        "prompt": "Which group identifies the alcohols in this lesson?",
+        "category": "Reading structures and functional groups",
+        "difficulty": "Foundation",
+        "options": [
+          "A free OH⁻ ion.",
+          "Only C=O.",
+          "A carbon chain with no oxygen.",
+          "–OH bonded to a saturated carbon outside a carboxyl group."
         ],
         "answer": 3
       },
-      "y10-alcohols-acids-005": {
-        "prompt": "Which arrangement is the complete carboxyl group?",
+      "y10-alcohols-acids-foundations-005": {
+        "prompt": "Which is the complete carboxyl group?",
         "category": "Reading structures and functional groups",
         "difficulty": "Foundation",
         "options": [
           "–C(=O)–OH",
-          "–CH₂–OH only",
+          "–CH₂OH",
           "–CH₃",
-          "–OH⁻"
+          "OH⁻"
         ],
         "answer": 0
       },
-      "y10-alcohols-acids-006": {
-        "prompt": "In the acid drawings, which atom joins both the upper O and lower OH branches?",
-        "category": "Reading structures and functional groups",
-        "difficulty": "Application",
-        "options": [
-          "The H atom in OH.",
-          "The same carboxyl carbon.",
-          "Two unrelated carbon atoms.",
-          "A sodium atom."
-        ],
-        "answer": 1
-      },
-      "y10-alcohols-acids-007": {
-        "prompt": "How many bonds, counting a double bond as two, surround the carboxyl carbon?",
-        "category": "Reading structures and functional groups",
-        "difficulty": "Application",
-        "options": [
-          "Three",
-          "Five",
-          "Four",
-          "Two"
-        ],
-        "answer": 2
-      },
-      "y10-alcohols-acids-008": {
-        "prompt": "What does a structural formula show that a molecular formula alone may not?",
+      "y10-alcohols-acids-foundations-006": {
+        "prompt": "Why is the OH in –COOH not an alcohol group?",
         "category": "Reading structures and functional groups",
         "difficulty": "Foundation",
         "options": [
-          "Only the liquid volume.",
-          "The exact reaction time.",
-          "The temperature of the sample.",
-          "How the atoms are connected."
+          "Every OH is a free ion.",
+          "It is part of a complete carboxyl group on a carbonyl carbon.",
+          "It contains no hydrogen.",
+          "It contains no oxygen."
         ],
-        "answer": 3
+        "answer": 1
       },
-      "y10-alcohols-acids-009": {
-        "prompt": "Why is ethanoic acid not classified as an alcohol just because it contains OH?",
+      "y10-alcohols-acids-foundations-007": {
+        "prompt": "What does one line between atoms represent?",
         "category": "Reading structures and functional groups",
-        "difficulty": "Challenge",
+        "difficulty": "Foundation",
         "options": [
-          "Its OH belongs to a complete –COOH group on a carbonyl carbon.",
-          "It contains no oxygen.",
-          "OH is never bonded to hydrogen.",
-          "Every acid must contain sodium."
+          "A free electron.",
+          "An atom count of three.",
+          "A single covalent bond.",
+          "A complete molecule."
         ],
-        "answer": 0
+        "answer": 2
       },
-      "y10-alcohols-acids-010": {
-        "prompt": "An acid formula is redrawn with C=O tilted upward and OH downward. What has changed?",
+      "y10-alcohols-acids-foundations-008": {
+        "prompt": "How many bonds does carbon normally form in these examples?",
         "category": "Reading structures and functional groups",
-        "difficulty": "Challenge",
-        "options": [
-          "A new atom has been created.",
-          "The display of the same connectivity, not the identity of the compound.",
-          "The number of carbon atoms.",
-          "The acid has necessarily become an alcohol."
-        ],
-        "answer": 1
-      },
-      "y10-alcohols-acids-011": {
-        "prompt": "What is the systematic name of CH₃OH?",
-        "category": "Naming alcohols and carboxylic acids",
         "difficulty": "Foundation",
         "options": [
-          "Methanoic acid",
-          "Propan-1-ol",
-          "Methanol",
-          "Ethanol"
-        ],
-        "answer": 2
-      },
-      "y10-alcohols-acids-012": {
-        "prompt": "Name CH₃–CH₂–OH.",
-        "category": "Naming alcohols and carboxylic acids",
-        "difficulty": "Foundation",
-        "options": [
-          "Ethanoic acid",
-          "Methanol",
-          "Butan-1-ol",
-          "Ethanol"
-        ],
-        "answer": 3
-      },
-      "y10-alcohols-acids-013": {
-        "prompt": "Name CH₃–CH₂–CH₂–OH using the lowest OH position.",
-        "category": "Naming alcohols and carboxylic acids",
-        "difficulty": "Application",
-        "options": [
-          "Propan-1-ol",
-          "Propan-3-ol",
-          "Propanoic acid",
-          "Ethanol"
-        ],
-        "answer": 0
-      },
-      "y10-alcohols-acids-014": {
-        "prompt": "Name CH₃–CH(OH)–CH₃.",
-        "category": "Naming alcohols and carboxylic acids",
-        "difficulty": "Application",
-        "options": [
-          "Butan-2-ol",
-          "Propan-2-ol",
-          "Propan-1-ol",
-          "Propanoic acid"
-        ],
-        "answer": 1
-      },
-      "y10-alcohols-acids-015": {
-        "prompt": "What is the preferred name for CH₃–CH₂–CH₂–CH₂–OH in this lesson?",
-        "category": "Naming alcohols and carboxylic acids",
-        "difficulty": "Challenge",
-        "options": [
-          "Propan-1-ol",
-          "Butanoic acid",
-          "Butan-1-ol",
-          "Butan-4-ol"
-        ],
-        "answer": 2
-      },
-      "y10-alcohols-acids-016": {
-        "prompt": "What is the systematic name of H–C(=O)–OH?",
-        "category": "Naming alcohols and carboxylic acids",
-        "difficulty": "Foundation",
-        "options": [
-          "Methanol",
-          "Ethanoic acid",
-          "Ethanol",
-          "Methanoic acid"
-        ],
-        "answer": 3
-      },
-      "y10-alcohols-acids-017": {
-        "prompt": "Name CH₃COOH, remembering the carboxyl carbon.",
-        "category": "Naming alcohols and carboxylic acids",
-        "difficulty": "Application",
-        "options": [
-          "Ethanoic acid",
-          "Methanoic acid",
-          "Ethanol",
-          "Propanoic acid"
-        ],
-        "answer": 0
-      },
-      "y10-alcohols-acids-018": {
-        "prompt": "Name CH₃–CH₂–COOH.",
-        "category": "Naming alcohols and carboxylic acids",
-        "difficulty": "Application",
-        "options": [
-          "Butanoic acid",
-          "Propanoic acid",
-          "Ethanoic acid",
-          "Propan-1-ol"
-        ],
-        "answer": 1
-      },
-      "y10-alcohols-acids-019": {
-        "prompt": "What is the systematic name of CH₃–CH₂–CH₂–COOH?",
-        "category": "Naming alcohols and carboxylic acids",
-        "difficulty": "Challenge",
-        "options": [
-          "Butan-1-ol",
-          "Ethanoic acid",
-          "Butanoic acid",
-          "Propanoic acid"
-        ],
-        "answer": 2
-      },
-      "y10-alcohols-acids-020": {
-        "prompt": "Which statement about acetic acid is correct?",
-        "category": "Naming alcohols and carboxylic acids",
-        "difficulty": "Foundation",
-        "options": [
-          "It is another name for ethanol.",
-          "It is always sodium ethanoate.",
-          "It is the systematic name of a four-carbon acid.",
-          "It is a common name for ethanoic acid."
-        ],
-        "answer": 3
-      },
-      "y10-alcohols-acids-021": {
-        "prompt": "What is a solvent?",
-        "category": "Alcohol properties production and uses",
-        "difficulty": "Foundation",
-        "options": [
-          "A substance that dissolves another substance.",
-          "A formula subscript.",
-          "A gas that must turn limewater milky.",
-          "A number before a formula."
-        ],
-        "answer": 0
-      },
-      "y10-alcohols-acids-022": {
-        "prompt": "What do the short-chain alcohols here share despite different chain lengths?",
-        "category": "Alcohol properties production and uses",
-        "difficulty": "Foundation",
-        "options": [
-          "A free sodium ion.",
-          "The alcohol hydroxyl functional group.",
-          "Exactly the same total carbon count.",
-          "A carboxyl group in every molecule."
-        ],
-        "answer": 1
-      },
-      "y10-alcohols-acids-023": {
-        "prompt": "In the ordinary dilute-water comparison, how is ethanol described?",
-        "category": "Alcohol properties production and uses",
-        "difficulty": "Foundation",
-        "options": [
-          "A strongly acidic carboxylic acid.",
-          "Necessarily a concentrated base.",
-          "Approximately neutral.",
-          "Identical to sodium hydroxide."
-        ],
-        "answer": 2
-      },
-      "y10-alcohols-acids-024": {
-        "prompt": "Which products form in the simplified yeast fermentation of glucose?",
-        "category": "Alcohol properties production and uses",
-        "difficulty": "Foundation",
-        "options": [
-          "Ethanoic acid only.",
-          "Sodium ethanoate and hydrogen.",
-          "Sodium hydroxide and water.",
-          "Ethanol and carbon dioxide."
-        ],
-        "answer": 3
-      },
-      "y10-alcohols-acids-025": {
-        "prompt": "What is the role of yeast enzymes in the fermentation model?",
-        "category": "Alcohol properties production and uses",
-        "difficulty": "Foundation",
-        "options": [
-          "They act as biological catalysts.",
-          "They supply new carbon atoms from nothing.",
-          "They are the carboxyl carbon.",
-          "They are position numbers in an alcohol name."
-        ],
-        "answer": 0
-      },
-      "y10-alcohols-acids-026": {
-        "prompt": "Which condition belongs to the simplified yeast fermentation described in the book?",
-        "category": "Alcohol properties production and uses",
-        "difficulty": "Application",
-        "options": [
-          "No glucose molecules present.",
-          "Oxygen-poor conditions.",
-          "A guarantee that ethanoic acid is the only product.",
-          "The same process as neutralising vinegar with NaOH."
-        ],
-        "answer": 1
-      },
-      "y10-alcohols-acids-027": {
-        "prompt": "In 2C₂H₅OH, what does the coefficient 2 multiply?",
-        "category": "Alcohol properties production and uses",
-        "difficulty": "Application",
-        "options": [
-          "Only the oxygen atom.",
-          "The acidity of the liquid.",
-          "The entire ethanol formula.",
-          "Only the last hydrogen atom."
-        ],
-        "answer": 2
-      },
-      "y10-alcohols-acids-028": {
-        "prompt": "How many carbon atoms are in two ethanol molecules?",
-        "category": "Alcohol properties production and uses",
-        "difficulty": "Application",
-        "options": [
+          "One",
           "Two",
           "Six",
-          "Eight",
           "Four"
         ],
         "answer": 3
       },
-      "y10-alcohols-acids-029": {
-        "prompt": "Which statement best describes the water-solubility trend taught for these alcohols?",
-        "category": "Alcohol properties production and uses",
-        "difficulty": "Challenge",
+      "y10-alcohols-acids-foundations-009": {
+        "prompt": "What does the subscript ₃ in CH₃ count?",
+        "category": "Reading structures and functional groups",
+        "difficulty": "Foundation",
         "options": [
-          "A longer carbon chain generally reduces water solubility, even when OH remains.",
-          "Adding a carbon always removes the OH group.",
-          "All alcohols contain no oxygen.",
-          "Solubility means the number of bonds on carbon."
+          "Three hydrogen atoms on that carbon.",
+          "Three carbon atoms.",
+          "Three whole molecules.",
+          "Three oxygen atoms."
         ],
         "answer": 0
       },
-      "y10-alcohols-acids-030": {
-        "prompt": "Why does the name “alcohol” not guarantee that a substance is suitable for drinking?",
-        "category": "Alcohol properties production and uses",
-        "difficulty": "Challenge",
+      "y10-alcohols-acids-foundations-010": {
+        "prompt": "Which correctly distinguishes –OH from OH⁻?",
+        "category": "Reading structures and functional groups",
+        "difficulty": "Foundation",
         "options": [
-          "It means all alcohols are dilute acids.",
-          "It is a chemical family name; different members have different properties and hazards.",
-          "It means every member is ethanol.",
-          "It means a molecule contains no carbon."
+          "OH⁻ is a carbon chain.",
+          "–OH is a bonded group; OH⁻ is a negatively charged ion.",
+          "They are always the same free ion.",
+          "–OH has no oxygen."
         ],
         "answer": 1
       },
-      "y10-alcohols-acids-031": {
-        "prompt": "What does “aqueous” mean?",
-        "category": "Carboxylic acids strength and concentration",
-        "difficulty": "Foundation",
-        "options": [
-          "Always a pure acid.",
-          "Only in the gas state.",
-          "Dissolved in water.",
-          "Containing no atoms."
-        ],
-        "answer": 2
-      },
-      "y10-alcohols-acids-032": {
-        "prompt": "What does it mean that ethanoic acid is weak in water?",
-        "category": "Carboxylic acids strength and concentration",
-        "difficulty": "Foundation",
-        "options": [
-          "There must be very little acid per litre.",
-          "It contains no hydrogen.",
-          "All its molecules are sodium ions.",
-          "Only a proportion of its molecules ionise."
-        ],
-        "answer": 3
-      },
-      "y10-alcohols-acids-033": {
-        "prompt": "What does “dilute” describe?",
-        "category": "Carboxylic acids strength and concentration",
-        "difficulty": "Foundation",
-        "options": [
-          "A relatively low concentration.",
-          "The absence of carbonyl groups.",
-          "A molecule with only one bond.",
-          "Complete ionisation in every case."
-        ],
-        "answer": 0
-      },
-      "y10-alcohols-acids-034": {
-        "prompt": "Which question is about acid strength rather than concentration?",
-        "category": "Carboxylic acids strength and concentration",
+      "y10-alcohols-acids-foundations-011": {
+        "prompt": "Give the systematic name of CH₃OH.",
+        "category": "Naming alcohols and carboxylic acids",
         "difficulty": "Application",
         "options": [
-          "How much acid is present per solution volume?",
-          "How extensively does the acid ionise under the stated conditions?",
-          "How much solution is in the bottle?",
-          "How many millilitres were poured?"
-        ],
-        "answer": 1
-      },
-      "y10-alcohols-acids-035": {
-        "prompt": "In CH₃COOH ⇌ CH₃COO⁻ + H⁺, which species is the ethanoate ion?",
-        "category": "Carboxylic acids strength and concentration",
-        "difficulty": "Foundation",
-        "options": [
-          "H₂O",
-          "CH₃CH₂OH",
-          "CH₃COO⁻",
-          "CH₃COOH"
+          "Propan-1-ol",
+          "Propan-2-ol",
+          "Methanol",
+          "Ethanol"
         ],
         "answer": 2
       },
-      "y10-alcohols-acids-036": {
-        "prompt": "What does the raised minus sign in CH₃COO⁻ indicate?",
-        "category": "Carboxylic acids strength and concentration",
-        "difficulty": "Foundation",
-        "options": [
-          "One fewer carbon atom.",
-          "The boiling point.",
-          "A fourth type of oxygen atom.",
-          "An electrical charge on the ion."
-        ],
-        "answer": 3
-      },
-      "y10-alcohols-acids-037": {
-        "prompt": "How should H⁺ in an aqueous acid equation be understood?",
-        "category": "Carboxylic acids strength and concentration",
+      "y10-alcohols-acids-foundations-012": {
+        "prompt": "Give the systematic name of CH₃CH₂OH.",
+        "category": "Naming alcohols and carboxylic acids",
         "difficulty": "Application",
         "options": [
-          "As convenient shorthand for a proton associated with water molecules.",
-          "As a bare proton permanently isolated from all water.",
-          "As a neutral ethanol molecule.",
-          "As the symbol for carbon dioxide."
-        ],
-        "answer": 0
-      },
-      "y10-alcohols-acids-038": {
-        "prompt": "At about 25 °C, which pH is neutral for water?",
-        "category": "Carboxylic acids strength and concentration",
-        "difficulty": "Foundation",
-        "options": [
-          "14",
-          "7",
-          "0",
-          "2"
-        ],
-        "answer": 1
-      },
-      "y10-alcohols-acids-039": {
-        "prompt": "Can the word “weak” alone give the exact pH of an ethanoic-acid solution?",
-        "category": "Carboxylic acids strength and concentration",
-        "difficulty": "Challenge",
-        "options": [
-          "Yes; weak always means pH 0.",
-          "Yes; weak means no ions exist.",
-          "No; concentration and the solution conditions also matter.",
-          "Yes; every weak acid solution is exactly pH 7."
-        ],
-        "answer": 2
-      },
-      "y10-alcohols-acids-040": {
-        "prompt": "Why is “all weak acid solutions have one fixed percentage ionised” unreliable?",
-        "category": "Carboxylic acids strength and concentration",
-        "difficulty": "Challenge",
-        "options": [
-          "Weak acids have no functional group.",
-          "Dilution creates new carbon atoms.",
-          "The carboxyl carbon disappears in water.",
-          "The extent of ionisation can also depend on concentration and conditions."
+          "Methanol",
+          "Propan-1-ol",
+          "Propan-2-ol",
+          "Ethanol"
         ],
         "answer": 3
       },
-      "y10-alcohols-acids-041": {
-        "prompt": "What products form when ethanoic acid neutralises sodium hydroxide?",
-        "category": "Acid reactions and observations",
-        "difficulty": "Foundation",
-        "options": [
-          "Sodium ethanoate and water.",
-          "Ethanol and oxygen.",
-          "Methanol and hydrogen.",
-          "Carbon dioxide only."
-        ],
-        "answer": 0
-      },
-      "y10-alcohols-acids-042": {
-        "prompt": "What is a salt in the ionic-compound sense used here?",
-        "category": "Acid reactions and observations",
-        "difficulty": "Foundation",
-        "options": [
-          "A position number in a name.",
-          "A compound made from positive and negative ions.",
-          "Any molecule containing bonded OH.",
-          "A double bond to oxygen."
-        ],
-        "answer": 1
-      },
-      "y10-alcohols-acids-043": {
-        "prompt": "Does the word neutralisation guarantee that any chosen mixture finishes at pH 7?",
-        "category": "Acid reactions and observations",
+      "y10-alcohols-acids-foundations-013": {
+        "prompt": "Give the systematic name of CH₃CH₂CH₂OH.",
+        "category": "Naming alcohols and carboxylic acids",
         "difficulty": "Application",
         "options": [
-          "Yes, even without a base.",
-          "No, because neutralisation cannot make water.",
-          "No; the final solution depends on substances and amounts mixed.",
-          "Yes, for any quantities whatsoever."
-        ],
-        "answer": 2
-      },
-      "y10-alcohols-acids-044": {
-        "prompt": "Which gas is expected from vinegar reacting with sodium hydrogencarbonate?",
-        "category": "Acid reactions and observations",
-        "difficulty": "Foundation",
-        "options": [
-          "Hydrogen",
-          "Oxygen",
-          "Nitrogen",
-          "Carbon dioxide"
-        ],
-        "answer": 3
-      },
-      "y10-alcohols-acids-045": {
-        "prompt": "What is another familiar name for sodium hydrogencarbonate?",
-        "category": "Acid reactions and observations",
-        "difficulty": "Foundation",
-        "options": [
-          "Baking soda",
+          "Propan-1-ol",
+          "Methanol",
           "Ethanol",
-          "Limewater",
-          "Ethanoic acid"
+          "Propan-2-ol"
         ],
         "answer": 0
       },
-      "y10-alcohols-acids-046": {
-        "prompt": "What is effervescence?",
-        "category": "Acid reactions and observations",
-        "difficulty": "Foundation",
+      "y10-alcohols-acids-foundations-014": {
+        "prompt": "Give the systematic name of CH₃CH(OH)CH₃.",
+        "category": "Naming alcohols and carboxylic acids",
+        "difficulty": "Application",
         "options": [
-          "A name ending for alcohols.",
-          "Visible formation of gas bubbles.",
-          "A guarantee that the liquid is boiling.",
-          "The dissolution of all carbon atoms."
+          "Propan-1-ol",
+          "Propan-2-ol",
+          "Methanol",
+          "Ethanol"
         ],
         "answer": 1
       },
-      "y10-alcohols-acids-047": {
-        "prompt": "Which standard observation supports identifying the gas as carbon dioxide?",
-        "category": "Acid reactions and observations",
+      "y10-alcohols-acids-foundations-015": {
+        "prompt": "Give the systematic name of CH₃CH₂CH₂CH₂OH.",
+        "category": "Naming alcohols and carboxylic acids",
         "difficulty": "Application",
         "options": [
-          "Its presence always makes ethanol strongly basic.",
-          "It removes the carboxyl carbon from every remaining acid molecule.",
-          "It turns limewater milky.",
-          "It must have a blue colour."
-        ],
-        "answer": 2
-      },
-      "y10-alcohols-acids-048": {
-        "prompt": "In the ordinary comparison, should ethanol show the same acid–carbonate effervescence as ethanoic acid?",
-        "category": "Acid reactions and observations",
-        "difficulty": "Application",
-        "options": [
-          "Yes, because both contain the letters OH.",
-          "Yes, because ethanol is NaOH.",
-          "No, because ethanol has no oxygen.",
-          "No; their complete functional groups have different behaviour."
-        ],
-        "answer": 3
-      },
-      "y10-alcohols-acids-049": {
-        "prompt": "Which set lists all the products in CH₃COOH + NaHCO₃ → … ?",
-        "category": "Acid reactions and observations",
-        "difficulty": "Challenge",
-        "options": [
-          "CH₃COONa, H₂O and CO₂",
-          "CH₃CH₂OH, H₂ and O₂",
-          "CH₃OH and NaOH only",
-          "CO₂ only, with sodium disappearing"
-        ],
-        "answer": 0
-      },
-      "y10-alcohols-acids-050": {
-        "prompt": "Why is observing bubbles alone insufficient to identify a gas?",
-        "category": "Acid reactions and observations",
-        "difficulty": "Challenge",
-        "options": [
-          "Every bubbling process is the same chemical reaction.",
-          "Different gases can form bubbles, so an appropriate identification test is needed.",
-          "Bubbles can only ever contain hydrogen.",
-          "Bubbles contain no matter."
-        ],
-        "answer": 1
-      },
-      "y10-alcohols-acids-051": {
-        "prompt": "Which organic product forms in the simplified oxidation of ethanol followed in this class?",
-        "category": "Ethanol oxidation and comparing the families",
-        "difficulty": "Foundation",
-        "options": [
-          "Sodium hydroxide",
-          "Glucose",
-          "Ethanoic acid",
+          "Ethanol",
+          "Propan-1-ol",
+          "Butan-1-ol",
           "Methanol"
         ],
         "answer": 2
       },
-      "y10-alcohols-acids-052": {
-        "prompt": "What happens to the two-carbon skeleton in the ethanol-to-ethanoic-acid conversion?",
-        "category": "Ethanol oxidation and comparing the families",
+      "y10-alcohols-acids-foundations-016": {
+        "prompt": "Give the systematic name of CH₃CH(OH)CH₂CH₃.",
+        "category": "Naming alcohols and carboxylic acids",
         "difficulty": "Application",
         "options": [
-          "It necessarily becomes a one-carbon skeleton.",
-          "It gains four new carbon atoms from oxygen.",
-          "All carbon atoms disappear.",
-          "It remains two carbons long while the end group changes."
+          "Methanol",
+          "Ethanol",
+          "Propan-1-ol",
+          "Butan-2-ol"
         ],
         "answer": 3
       },
-      "y10-alcohols-acids-053": {
-        "prompt": "In the oxidation description used for this conversion, what can oxidation mean?",
-        "category": "Ethanol oxidation and comparing the families",
-        "difficulty": "Foundation",
+      "y10-alcohols-acids-foundations-017": {
+        "prompt": "Give the systematic name of HCOOH.",
+        "category": "Naming alcohols and carboxylic acids",
+        "difficulty": "Application",
         "options": [
-          "Gaining oxygen and/or losing hydrogen.",
-          "Always gaining sodium atoms.",
-          "Only dissolving without changing bonds.",
-          "Adding a position number to a name."
+          "Methanoic acid",
+          "Methanol",
+          "Ethanol",
+          "Propan-1-ol"
         ],
         "answer": 0
       },
-      "y10-alcohols-acids-054": {
-        "prompt": "Which process uses glucose to produce ethanol and CO₂ under the stated oxygen-poor conditions?",
-        "category": "Ethanol oxidation and comparing the families",
-        "difficulty": "Foundation",
+      "y10-alcohols-acids-foundations-018": {
+        "prompt": "Give the systematic name of CH₃COOH.",
+        "category": "Naming alcohols and carboxylic acids",
+        "difficulty": "Application",
         "options": [
-          "Acid–hydrogencarbonate effervescence",
-          "Fermentation",
-          "Ethanol oxidation to vinegar",
-          "Acid–base neutralisation"
+          "Propan-1-ol",
+          "Ethanoic acid",
+          "Methanol",
+          "Ethanol"
         ],
         "answer": 1
       },
-      "y10-alcohols-acids-055": {
-        "prompt": "Which comparison between fermentation and vinegar production is correct?",
-        "category": "Ethanol oxidation and comparing the families",
+      "y10-alcohols-acids-foundations-019": {
+        "prompt": "Give the systematic name of CH₃CH₂COOH.",
+        "category": "Naming alcohols and carboxylic acids",
         "difficulty": "Application",
         "options": [
-          "Neither changes atom connections.",
-          "Both are identical to reacting vinegar with baking soda.",
-          "Fermentation makes ethanol from glucose; the vinegar conversion uses oxygen to oxidise ethanol to ethanoic acid.",
-          "Both always have ethanoic acid as their only product."
+          "Ethanol",
+          "Propan-1-ol",
+          "Propanoic acid",
+          "Methanol"
         ],
         "answer": 2
       },
-      "y10-alcohols-acids-056": {
-        "prompt": "What does the ordinary reversible arrow ⇌ indicate?",
-        "category": "Ethanol oxidation and comparing the families",
-        "difficulty": "Foundation",
+      "y10-alcohols-acids-foundations-020": {
+        "prompt": "Give the systematic name of CH₃CH₂CH₂COOH.",
+        "category": "Naming alcohols and carboxylic acids",
+        "difficulty": "Application",
         "options": [
-          "The amounts on both sides must be equal.",
-          "No molecules can change.",
-          "Carbon atoms do not need to be conserved.",
-          "The reaction can proceed in both directions."
+          "Methanol",
+          "Ethanol",
+          "Propan-1-ol",
+          "Butanoic acid"
         ],
         "answer": 3
       },
-      "y10-alcohols-acids-057": {
-        "prompt": "Which statement is a sensible limit of the ethanol example?",
-        "category": "Ethanol oxidation and comparing the families",
-        "difficulty": "Challenge",
+      "y10-alcohols-acids-foundations-021": {
+        "prompt": "Choose the condensed structural formula of methanol.",
+        "category": "Writing condensed structural formulas",
+        "difficulty": "Application",
         "options": [
-          "Do not assume every alcohol oxidises to the same acid.",
-          "Every alcohol must give ethanoic acid.",
-          "Every oxygen-containing molecule is ethanol.",
-          "No alcohol can change functional group."
+          "CH₃OH",
+          "CH₃CH₂OH",
+          "CH₃CH₂CH₂OH",
+          "CH₃CH(OH)CH₃"
         ],
         "answer": 0
       },
-      "y10-alcohols-acids-058": {
-        "prompt": "How many oxygen atoms are present on the reactant side of CH₃CH₂OH + O₂ → CH₃COOH + H₂O?",
-        "category": "Ethanol oxidation and comparing the families",
+      "y10-alcohols-acids-foundations-022": {
+        "prompt": "Choose the condensed structural formula of ethanol.",
+        "category": "Writing condensed structural formulas",
         "difficulty": "Application",
         "options": [
-          "Four",
-          "Three",
-          "One",
-          "Two"
+          "CH₃CH(OH)CH₃",
+          "CH₃CH₂OH",
+          "CH₃OH",
+          "CH₃CH₂CH₂OH"
         ],
         "answer": 1
       },
-      "y10-alcohols-acids-059": {
-        "prompt": "Which evidence-and-reasoning sequence is most appropriate before using the work mat?",
-        "category": "Ethanol oxidation and comparing the families",
-        "difficulty": "Challenge",
+      "y10-alcohols-acids-foundations-023": {
+        "prompt": "Choose the condensed structural formula of propan-1-ol.",
+        "category": "Writing condensed structural formulas",
+        "difficulty": "Application",
         "options": [
-          "Choose a family from bottle colour alone.",
-          "Ignore the carbonyl and count only loose hydrogens.",
-          "Read the complete group, identify the family, predict behaviour, then compare observations.",
-          "Call any OH-containing substance an alcohol immediately."
+          "CH₃CH₂OH",
+          "CH₃CH(OH)CH₃",
+          "CH₃CH₂CH₂OH",
+          "CH₃OH"
         ],
         "answer": 2
       },
-      "y10-alcohols-acids-060": {
-        "prompt": "A formula has OH attached to a carbon that is also double-bonded to O. What is the best classification?",
-        "category": "Ethanol oxidation and comparing the families",
+      "y10-alcohols-acids-foundations-024": {
+        "prompt": "Choose the condensed structural formula of propan-2-ol.",
+        "category": "Writing condensed structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "CH₃OH",
+          "CH₃CH₂OH",
+          "CH₃CH₂CH₂OH",
+          "CH₃CH(OH)CH₃"
+        ],
+        "answer": 3
+      },
+      "y10-alcohols-acids-foundations-025": {
+        "prompt": "Choose the condensed structural formula of butan-1-ol.",
+        "category": "Writing condensed structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "CH₃CH₂CH₂CH₂OH",
+          "CH₃OH",
+          "CH₃CH₂OH",
+          "CH₃CH₂CH₂OH"
+        ],
+        "answer": 0
+      },
+      "y10-alcohols-acids-foundations-026": {
+        "prompt": "Choose the condensed structural formula of butan-2-ol.",
+        "category": "Writing condensed structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "CH₃CH₂CH₂OH",
+          "CH₃CH(OH)CH₂CH₃",
+          "CH₃OH",
+          "CH₃CH₂OH"
+        ],
+        "answer": 1
+      },
+      "y10-alcohols-acids-foundations-027": {
+        "prompt": "Choose the condensed structural formula of methanoic acid.",
+        "category": "Writing condensed structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "CH₃CH₂OH",
+          "CH₃CH₂CH₂OH",
+          "HCOOH",
+          "CH₃OH"
+        ],
+        "answer": 2
+      },
+      "y10-alcohols-acids-foundations-028": {
+        "prompt": "Choose the condensed structural formula of ethanoic acid.",
+        "category": "Writing condensed structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "CH₃OH",
+          "CH₃CH₂OH",
+          "CH₃CH₂CH₂OH",
+          "CH₃COOH"
+        ],
+        "answer": 3
+      },
+      "y10-alcohols-acids-foundations-029": {
+        "prompt": "Choose the condensed structural formula of propanoic acid.",
+        "category": "Writing condensed structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "CH₃CH₂COOH",
+          "CH₃OH",
+          "CH₃CH₂OH",
+          "CH₃CH₂CH₂OH"
+        ],
+        "answer": 0
+      },
+      "y10-alcohols-acids-foundations-030": {
+        "prompt": "Choose the condensed structural formula of butanoic acid.",
+        "category": "Writing condensed structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "CH₃CH₂CH₂OH",
+          "CH₃CH₂CH₂COOH",
+          "CH₃OH",
+          "CH₃CH₂OH"
+        ],
+        "answer": 1
+      },
+      "y10-alcohols-acids-foundations-031": {
+        "prompt": "Count the atoms in CH₃OH (methanol). What is its molecular formula?",
+        "category": "Molecular formulas and atom counts",
+        "difficulty": "Application",
+        "options": [
+          "C₃H₈O",
+          "C₄H₁₀O",
+          "CH₄O",
+          "C₂H₆O"
+        ],
+        "answer": 2
+      },
+      "y10-alcohols-acids-foundations-032": {
+        "prompt": "Count the atoms in CH₃CH₂OH (ethanol). What is its molecular formula?",
+        "category": "Molecular formulas and atom counts",
+        "difficulty": "Application",
+        "options": [
+          "CH₄O",
+          "C₃H₈O",
+          "C₄H₁₀O",
+          "C₂H₆O"
+        ],
+        "answer": 3
+      },
+      "y10-alcohols-acids-foundations-033": {
+        "prompt": "Count the atoms in CH₃CH₂CH₂OH (propan-1-ol). What is its molecular formula?",
+        "category": "Molecular formulas and atom counts",
+        "difficulty": "Application",
+        "options": [
+          "C₃H₈O",
+          "CH₄O",
+          "C₂H₆O",
+          "C₄H₁₀O"
+        ],
+        "answer": 0
+      },
+      "y10-alcohols-acids-foundations-034": {
+        "prompt": "Count the atoms in CH₃CH(OH)CH₃ (propan-2-ol). What is its molecular formula?",
+        "category": "Molecular formulas and atom counts",
+        "difficulty": "Application",
+        "options": [
+          "C₄H₁₀O",
+          "C₃H₈O",
+          "CH₄O",
+          "C₂H₆O"
+        ],
+        "answer": 1
+      },
+      "y10-alcohols-acids-foundations-035": {
+        "prompt": "Count the atoms in CH₃CH₂CH₂CH₂OH (butan-1-ol). What is its molecular formula?",
+        "category": "Molecular formulas and atom counts",
+        "difficulty": "Application",
+        "options": [
+          "C₂H₆O",
+          "C₃H₈O",
+          "C₄H₁₀O",
+          "CH₄O"
+        ],
+        "answer": 2
+      },
+      "y10-alcohols-acids-foundations-036": {
+        "prompt": "Count the atoms in CH₃CH(OH)CH₂CH₃ (butan-2-ol). What is its molecular formula?",
+        "category": "Molecular formulas and atom counts",
+        "difficulty": "Application",
+        "options": [
+          "CH₄O",
+          "C₂H₆O",
+          "C₃H₈O",
+          "C₄H₁₀O"
+        ],
+        "answer": 3
+      },
+      "y10-alcohols-acids-foundations-037": {
+        "prompt": "Count the atoms in HCOOH (methanoic acid). What is its molecular formula?",
+        "category": "Molecular formulas and atom counts",
+        "difficulty": "Application",
+        "options": [
+          "CH₂O₂",
+          "CH₄O",
+          "C₂H₆O",
+          "C₃H₈O"
+        ],
+        "answer": 0
+      },
+      "y10-alcohols-acids-foundations-038": {
+        "prompt": "Count the atoms in CH₃COOH (ethanoic acid). What is its molecular formula?",
+        "category": "Molecular formulas and atom counts",
+        "difficulty": "Application",
+        "options": [
+          "C₃H₈O",
+          "C₂H₄O₂",
+          "CH₄O",
+          "C₂H₆O"
+        ],
+        "answer": 1
+      },
+      "y10-alcohols-acids-foundations-039": {
+        "prompt": "Count the atoms in CH₃CH₂COOH (propanoic acid). What is its molecular formula?",
+        "category": "Molecular formulas and atom counts",
+        "difficulty": "Application",
+        "options": [
+          "C₂H₆O",
+          "C₃H₈O",
+          "C₃H₆O₂",
+          "CH₄O"
+        ],
+        "answer": 2
+      },
+      "y10-alcohols-acids-foundations-040": {
+        "prompt": "Count the atoms in CH₃CH₂CH₂COOH (butanoic acid). What is its molecular formula?",
+        "category": "Molecular formulas and atom counts",
+        "difficulty": "Application",
+        "options": [
+          "CH₄O",
+          "C₂H₆O",
+          "C₃H₈O",
+          "C₄H₈O₂"
+        ],
+        "answer": 3
+      },
+      "y10-alcohols-acids-foundations-041": {
+        "prompt": "Why is CH₃CH₂CH₂OH named propan-1-ol rather than propan-3-ol?",
+        "category": "Numbering and structural isomers",
+        "difficulty": "Application",
+        "options": [
+          "Number from the end nearest OH.",
+          "Always number from the left of the page.",
+          "Ignore the OH position.",
+          "There are only two carbons."
+        ],
+        "answer": 0
+      },
+      "y10-alcohols-acids-foundations-042": {
+        "prompt": "Why is CH₃CH(OH)CH₂CH₃ not called butan-3-ol?",
+        "category": "Numbering and structural isomers",
         "difficulty": "Challenge",
         "options": [
-          "An alcohol simply because OH is visible.",
-          "Sodium hydroxide.",
-          "A carbon-free molecule.",
-          "A carboxylic acid with the complete –COOH group."
+          "OH must always be carbon 1.",
+          "The opposite numbering gives OH position 2.",
+          "It has three carbons.",
+          "It has no OH."
+        ],
+        "answer": 1
+      },
+      "y10-alcohols-acids-foundations-043": {
+        "prompt": "Which pair are two alcohol structural isomers with formula C₃H₈O?",
+        "category": "Numbering and structural isomers",
+        "difficulty": "Challenge",
+        "options": [
+          "Ethanol and ethanoic acid.",
+          "Propanoic acid and butanoic acid.",
+          "Propan-1-ol and propan-2-ol.",
+          "Methanol and ethanol."
+        ],
+        "answer": 2
+      },
+      "y10-alcohols-acids-foundations-044": {
+        "prompt": "What are structural isomers?",
+        "category": "Numbering and structural isomers",
+        "difficulty": "Challenge",
+        "options": [
+          "Two drawings that differ only by rotation.",
+          "Any two compounds with oxygen.",
+          "Two samples of one molecule at different temperatures.",
+          "Compounds with the same molecular formula but different atom connections."
+        ],
+        "answer": 3
+      },
+      "y10-alcohols-acids-foundations-045": {
+        "prompt": "Which carbon is numbered 1 in a simple carboxylic acid?",
+        "category": "Numbering and structural isomers",
+        "difficulty": "Application",
+        "options": [
+          "The carbon of COOH.",
+          "The carbon farthest from COOH.",
+          "An oxygen atom.",
+          "A hydrogen atom."
+        ],
+        "answer": 0
+      },
+      "y10-alcohols-acids-foundations-046": {
+        "prompt": "A student calls CH₃CH₂COOH ethanoic acid. What was missed?",
+        "category": "Numbering and structural isomers",
+        "difficulty": "Application",
+        "options": [
+          "Two carbon atoms in each H.",
+          "The carbon in COOH, making three carbons in total.",
+          "An extra oxygen with no carbon.",
+          "The sodium atom."
+        ],
+        "answer": 1
+      },
+      "y10-alcohols-acids-foundations-047": {
+        "prompt": "What does the 2 in propan-2-ol tell you?",
+        "category": "Numbering and structural isomers",
+        "difficulty": "Application",
+        "options": [
+          "There are two molecules.",
+          "The chain has two carbons.",
+          "OH is attached to carbon 2.",
+          "There are two oxygen atoms."
+        ],
+        "answer": 2
+      },
+      "y10-alcohols-acids-foundations-048": {
+        "prompt": "Which condensed formula puts OH on carbon 2 of a four-carbon chain?",
+        "category": "Numbering and structural isomers",
+        "difficulty": "Application",
+        "options": [
+          "CH₃CH₂CH₂CH₂OH",
+          "CH₃CH₂CH₂COOH",
+          "CH₃OH",
+          "CH₃CH(OH)CH₂CH₃"
+        ],
+        "answer": 3
+      },
+      "y10-alcohols-acids-foundations-049": {
+        "prompt": "What is the molecular formula shared by butan-1-ol and butan-2-ol?",
+        "category": "Numbering and structural isomers",
+        "difficulty": "Application",
+        "options": [
+          "C₄H₁₀O",
+          "C₄H₈O₂",
+          "C₃H₈O",
+          "C₂H₆O"
+        ],
+        "answer": 0
+      },
+      "y10-alcohols-acids-foundations-050": {
+        "prompt": "Does rotating a displayed formula create a structural isomer?",
+        "category": "Numbering and structural isomers",
+        "difficulty": "Challenge",
+        "options": [
+          "No, because isomers cannot exist.",
+          "No, if the same atoms remain connected.",
+          "Yes, every rotation makes a new compound.",
+          "Yes, if the paper is turned upside down."
+        ],
+        "answer": 1
+      },
+      "y10-alcohols-acids-foundations-051": {
+        "prompt": "What does aqueous mean?",
+        "category": "Simple properties and family comparisons",
+        "difficulty": "Foundation",
+        "options": [
+          "Pure acid with no water.",
+          "A carbon-free substance.",
+          "Dissolved in water.",
+          "Always a gas."
+        ],
+        "answer": 2
+      },
+      "y10-alcohols-acids-foundations-052": {
+        "prompt": "What is a solvent?",
+        "category": "Simple properties and family comparisons",
+        "difficulty": "Foundation",
+        "options": [
+          "An atom count.",
+          "A bond position.",
+          "A type of carbon nucleus.",
+          "A substance that dissolves another substance."
+        ],
+        "answer": 3
+      },
+      "y10-alcohols-acids-foundations-053": {
+        "prompt": "Which ordinary classroom comparison describes ethanol in water?",
+        "category": "Simple properties and family comparisons",
+        "difficulty": "Foundation",
+        "options": [
+          "Approximately neutral.",
+          "Identical to sodium hydroxide.",
+          "Necessarily a strong acid.",
+          "Necessarily pH 0."
+        ],
+        "answer": 0
+      },
+      "y10-alcohols-acids-foundations-054": {
+        "prompt": "What does weak acid mean for ethanoic acid in water?",
+        "category": "Simple properties and family comparisons",
+        "difficulty": "Foundation",
+        "options": [
+          "The molecules contain no oxygen.",
+          "Only a proportion of the acid molecules ionise.",
+          "The solution must have very little acid per litre.",
+          "There is no hydrogen."
+        ],
+        "answer": 1
+      },
+      "y10-alcohols-acids-foundations-055": {
+        "prompt": "What does dilute describe?",
+        "category": "Simple properties and family comparisons",
+        "difficulty": "Foundation",
+        "options": [
+          "An OH position.",
+          "A particular bond angle.",
+          "A relatively low concentration.",
+          "A short carbon chain."
+        ],
+        "answer": 2
+      },
+      "y10-alcohols-acids-foundations-056": {
+        "prompt": "Can a weak acid be concentrated?",
+        "category": "Simple properties and family comparisons",
+        "difficulty": "Foundation",
+        "options": [
+          "No; weak always means dilute.",
+          "No; acids cannot dissolve.",
+          "Yes, because weak means no water.",
+          "Yes; strength and concentration describe different things."
+        ],
+        "answer": 3
+      },
+      "y10-alcohols-acids-foundations-057": {
+        "prompt": "Which formula represents a carboxylic acid rather than an alcohol?",
+        "category": "Simple properties and family comparisons",
+        "difficulty": "Foundation",
+        "options": [
+          "CH₃COOH",
+          "CH₃OH",
+          "CH₃CH₂OH",
+          "CH₃CH(OH)CH₃"
+        ],
+        "answer": 0
+      },
+      "y10-alcohols-acids-foundations-058": {
+        "prompt": "Which small alcohol is commonly used as a solvent?",
+        "category": "Simple properties and family comparisons",
+        "difficulty": "Foundation",
+        "options": [
+          "Carbon dioxide",
+          "Ethanol",
+          "Sodium hydroxide",
+          "Water-free sodium ions"
+        ],
+        "answer": 1
+      },
+      "y10-alcohols-acids-foundations-059": {
+        "prompt": "What is the usual water-solubility trend as an alcohol carbon chain gets longer?",
+        "category": "Simple properties and family comparisons",
+        "difficulty": "Foundation",
+        "options": [
+          "OH disappears automatically.",
+          "All members become the same compound.",
+          "Solubility generally decreases.",
+          "It always doubles for each carbon."
+        ],
+        "answer": 2
+      },
+      "y10-alcohols-acids-foundations-060": {
+        "prompt": "Can the formula C₃H₈O alone distinguish propan-1-ol from propan-2-ol?",
+        "category": "Simple properties and family comparisons",
+        "difficulty": "Foundation",
+        "options": [
+          "Yes; it specifies every bond.",
+          "Yes; it contains a printed position number.",
+          "No; neither compound contains oxygen.",
+          "No; a structural formula is needed to locate OH."
         ],
         "answer": 3
       }
@@ -11926,12 +11933,747 @@ var QUESTION_BANKS_ = {
     "categories": [
       "Reading structures and functional groups",
       "Naming alcohols and carboxylic acids",
-      "Alcohol properties production and uses",
-      "Carboxylic acids strength and concentration",
-      "Acid reactions and observations",
-      "Ethanol oxidation and comparing the families"
+      "Writing condensed structural formulas",
+      "Molecular formulas and atom counts",
+      "Numbering and structural isomers",
+      "Simple properties and family comparisons"
     ],
-    "signature": "180e0a1f2c7cfe8a87d6ae71da218c2d1776ba243758216d2afbd5fbe18e2765"
+    "signature": "60509a916db5db176b05d12f18f47751f5923179dc304d969662cd5d5abb5b26"
+  },
+  "y10-esters": {
+    "course": "Year 10 Chemistry",
+    "questions": {
+      "y10-esters-foundations-001": {
+        "prompt": "Which connected group identifies a simple ester?",
+        "category": "Recognising ester structures",
+        "difficulty": "Foundation",
+        "options": [
+          "–C(=O)–O– joined to another carbon group.",
+          "A free OH⁻ ion.",
+          "A lone C=C double bond.",
+          "An isolated NH₂ group."
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-002": {
+        "prompt": "How many oxygen atoms are in the single ester group studied here?",
+        "category": "Recognising ester structures",
+        "difficulty": "Foundation",
+        "options": [
+          "Zero",
+          "Two",
+          "One",
+          "Three"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-003": {
+        "prompt": "What is a carbonyl group?",
+        "category": "Recognising ester structures",
+        "difficulty": "Foundation",
+        "options": [
+          "O–H",
+          "C–C",
+          "C=O",
+          "C–H"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-004": {
+        "prompt": "Which formula shows a simple ester?",
+        "category": "Recognising ester structures",
+        "difficulty": "Foundation",
+        "options": [
+          "CH₃CH₂OH",
+          "CH₃COOH",
+          "CH₃CH₃",
+          "CH₃COOCH₃"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-005": {
+        "prompt": "What distinguishes CH₃COOCH₃ from CH₃COOH structurally?",
+        "category": "Recognising ester structures",
+        "difficulty": "Foundation",
+        "options": [
+          "The bridging oxygen is bonded to CH₃ rather than H.",
+          "It has no carbonyl.",
+          "It contains sodium.",
+          "Both have identical atom connections."
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-006": {
+        "prompt": "How many words are used in the simple ester names here?",
+        "category": "Recognising ester structures",
+        "difficulty": "Foundation",
+        "options": [
+          "None",
+          "Two",
+          "One",
+          "Four"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-007": {
+        "prompt": "Which part is written first in methyl ethanoate?",
+        "category": "Recognising ester structures",
+        "difficulty": "Foundation",
+        "options": [
+          "The molecular formula.",
+          "The boiling point.",
+          "Methyl, the alkyl part attached through the single-bonded oxygen.",
+          "Ethanoate, the carbonyl-side part."
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-008": {
+        "prompt": "Which ending identifies the second word of these ester names?",
+        "category": "Recognising ester structures",
+        "difficulty": "Foundation",
+        "options": [
+          "–ol",
+          "–ene",
+          "–amine",
+          "–oate"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-009": {
+        "prompt": "What does the molecular formula of an ester show?",
+        "category": "Recognising ester structures",
+        "difficulty": "Foundation",
+        "options": [
+          "Its total atom counts.",
+          "Which oxygen bond is double by itself.",
+          "The order of every bond.",
+          "Its volume in a bottle."
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-010": {
+        "prompt": "Can different ester structures share a molecular formula?",
+        "category": "Recognising ester structures",
+        "difficulty": "Foundation",
+        "options": [
+          "Yes; because oxygen atoms are ignored.",
+          "Yes; the carbon atoms can be distributed differently on the two sides.",
+          "No; every molecular formula specifies one connection pattern.",
+          "No; esters contain no carbon."
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-011": {
+        "prompt": "Name the ester HCOOCH₃.",
+        "category": "Naming esters",
+        "difficulty": "Application",
+        "options": [
+          "methyl propanoate",
+          "methyl butanoate",
+          "methyl methanoate",
+          "methyl ethanoate"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-012": {
+        "prompt": "Name the ester CH₃COOCH₃.",
+        "category": "Naming esters",
+        "difficulty": "Application",
+        "options": [
+          "methyl methanoate",
+          "methyl propanoate",
+          "methyl butanoate",
+          "methyl ethanoate"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-013": {
+        "prompt": "Name the ester CH₃CH₂COOCH₃.",
+        "category": "Naming esters",
+        "difficulty": "Application",
+        "options": [
+          "methyl propanoate",
+          "methyl methanoate",
+          "methyl ethanoate",
+          "methyl butanoate"
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-014": {
+        "prompt": "Name the ester CH₃CH₂CH₂COOCH₃.",
+        "category": "Naming esters",
+        "difficulty": "Application",
+        "options": [
+          "methyl propanoate",
+          "methyl butanoate",
+          "methyl methanoate",
+          "methyl ethanoate"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-015": {
+        "prompt": "Name the ester HCOOCH₂CH₃.",
+        "category": "Naming esters",
+        "difficulty": "Application",
+        "options": [
+          "methyl ethanoate",
+          "methyl propanoate",
+          "ethyl methanoate",
+          "methyl methanoate"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-016": {
+        "prompt": "Name the ester CH₃COOCH₂CH₃.",
+        "category": "Naming esters",
+        "difficulty": "Application",
+        "options": [
+          "methyl methanoate",
+          "methyl ethanoate",
+          "methyl propanoate",
+          "ethyl ethanoate"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-017": {
+        "prompt": "Name the ester CH₃CH₂COOCH₂CH₃.",
+        "category": "Naming esters",
+        "difficulty": "Application",
+        "options": [
+          "ethyl propanoate",
+          "methyl methanoate",
+          "methyl ethanoate",
+          "methyl propanoate"
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-018": {
+        "prompt": "Name the ester CH₃CH₂CH₂COOCH₂CH₃.",
+        "category": "Naming esters",
+        "difficulty": "Application",
+        "options": [
+          "methyl propanoate",
+          "ethyl butanoate",
+          "methyl methanoate",
+          "methyl ethanoate"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-019": {
+        "prompt": "Name the ester HCOOCH₂CH₂CH₃.",
+        "category": "Naming esters",
+        "difficulty": "Application",
+        "options": [
+          "methyl ethanoate",
+          "methyl propanoate",
+          "propyl methanoate",
+          "methyl methanoate"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-020": {
+        "prompt": "Name the ester CH₃COOCH₂CH₂CH₃.",
+        "category": "Naming esters",
+        "difficulty": "Application",
+        "options": [
+          "methyl methanoate",
+          "methyl ethanoate",
+          "methyl propanoate",
+          "propyl ethanoate"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-021": {
+        "prompt": "Choose the condensed structural formula of methyl methanoate.",
+        "category": "Writing ester structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "HCOOCH₃",
+          "CH₃COOCH₃",
+          "CH₃CH₂COOCH₃",
+          "CH₃CH₂CH₂COOCH₃"
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-022": {
+        "prompt": "Choose the condensed structural formula of methyl ethanoate.",
+        "category": "Writing ester structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "CH₃CH₂CH₂COOCH₃",
+          "CH₃COOCH₃",
+          "HCOOCH₃",
+          "CH₃CH₂COOCH₃"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-023": {
+        "prompt": "Choose the condensed structural formula of methyl propanoate.",
+        "category": "Writing ester structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "CH₃COOCH₃",
+          "CH₃CH₂CH₂COOCH₃",
+          "CH₃CH₂COOCH₃",
+          "HCOOCH₃"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-024": {
+        "prompt": "Choose the condensed structural formula of methyl butanoate.",
+        "category": "Writing ester structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "HCOOCH₃",
+          "CH₃COOCH₃",
+          "CH₃CH₂COOCH₃",
+          "CH₃CH₂CH₂COOCH₃"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-025": {
+        "prompt": "Choose the condensed structural formula of ethyl methanoate.",
+        "category": "Writing ester structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "HCOOCH₂CH₃",
+          "HCOOCH₃",
+          "CH₃COOCH₃",
+          "CH₃CH₂COOCH₃"
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-026": {
+        "prompt": "Choose the condensed structural formula of ethyl ethanoate.",
+        "category": "Writing ester structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "CH₃CH₂COOCH₃",
+          "CH₃COOCH₂CH₃",
+          "HCOOCH₃",
+          "CH₃COOCH₃"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-027": {
+        "prompt": "Choose the condensed structural formula of ethyl propanoate.",
+        "category": "Writing ester structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "CH₃COOCH₃",
+          "CH₃CH₂COOCH₃",
+          "CH₃CH₂COOCH₂CH₃",
+          "HCOOCH₃"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-028": {
+        "prompt": "Choose the condensed structural formula of ethyl butanoate.",
+        "category": "Writing ester structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "HCOOCH₃",
+          "CH₃COOCH₃",
+          "CH₃CH₂COOCH₃",
+          "CH₃CH₂CH₂COOCH₂CH₃"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-029": {
+        "prompt": "Choose the condensed structural formula of propyl methanoate.",
+        "category": "Writing ester structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "HCOOCH₂CH₂CH₃",
+          "HCOOCH₃",
+          "CH₃COOCH₃",
+          "CH₃CH₂COOCH₃"
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-030": {
+        "prompt": "Choose the condensed structural formula of propyl ethanoate.",
+        "category": "Writing ester structural formulas",
+        "difficulty": "Application",
+        "options": [
+          "CH₃CH₂COOCH₃",
+          "CH₃COOCH₂CH₂CH₃",
+          "HCOOCH₃",
+          "CH₃COOCH₃"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-031": {
+        "prompt": "What is the molecular formula of HCOOCH₃ (methyl methanoate)?",
+        "category": "Molecular formulas and carbon counts",
+        "difficulty": "Challenge",
+        "options": [
+          "C₄H₈O₂",
+          "C₅H₁₀O₂",
+          "C₂H₄O₂",
+          "C₃H₆O₂"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-032": {
+        "prompt": "What is the molecular formula of CH₃COOCH₃ (methyl ethanoate)?",
+        "category": "Molecular formulas and carbon counts",
+        "difficulty": "Application",
+        "options": [
+          "C₂H₄O₂",
+          "C₄H₈O₂",
+          "C₅H₁₀O₂",
+          "C₃H₆O₂"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-033": {
+        "prompt": "What is the molecular formula of CH₃CH₂COOCH₃ (methyl propanoate)?",
+        "category": "Molecular formulas and carbon counts",
+        "difficulty": "Application",
+        "options": [
+          "C₄H₈O₂",
+          "C₂H₄O₂",
+          "C₃H₆O₂",
+          "C₅H₁₀O₂"
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-034": {
+        "prompt": "What is the molecular formula of CH₃CH₂CH₂COOCH₃ (methyl butanoate)?",
+        "category": "Molecular formulas and carbon counts",
+        "difficulty": "Challenge",
+        "options": [
+          "C₄H₈O₂",
+          "C₅H₁₀O₂",
+          "C₂H₄O₂",
+          "C₃H₆O₂"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-035": {
+        "prompt": "What is the molecular formula of HCOOCH₂CH₃ (ethyl methanoate)?",
+        "category": "Molecular formulas and carbon counts",
+        "difficulty": "Application",
+        "options": [
+          "C₄H₈O₂",
+          "C₅H₁₀O₂",
+          "C₃H₆O₂",
+          "C₂H₄O₂"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-036": {
+        "prompt": "What is the molecular formula of CH₃COOCH₂CH₃ (ethyl ethanoate)?",
+        "category": "Molecular formulas and carbon counts",
+        "difficulty": "Application",
+        "options": [
+          "C₂H₄O₂",
+          "C₃H₆O₂",
+          "C₅H₁₀O₂",
+          "C₄H₈O₂"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-037": {
+        "prompt": "What is the molecular formula of CH₃CH₂COOCH₂CH₃ (ethyl propanoate)?",
+        "category": "Molecular formulas and carbon counts",
+        "difficulty": "Challenge",
+        "options": [
+          "C₅H₁₀O₂",
+          "C₂H₄O₂",
+          "C₃H₆O₂",
+          "C₄H₈O₂"
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-038": {
+        "prompt": "What is the molecular formula of CH₃CH₂CH₂COOCH₂CH₃ (ethyl butanoate)?",
+        "category": "Molecular formulas and carbon counts",
+        "difficulty": "Application",
+        "options": [
+          "C₄H₈O₂",
+          "C₆H₁₂O₂",
+          "C₂H₄O₂",
+          "C₃H₆O₂"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-039": {
+        "prompt": "What is the molecular formula of HCOOCH₂CH₂CH₃ (propyl methanoate)?",
+        "category": "Molecular formulas and carbon counts",
+        "difficulty": "Application",
+        "options": [
+          "C₃H₆O₂",
+          "C₅H₁₀O₂",
+          "C₄H₈O₂",
+          "C₂H₄O₂"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-040": {
+        "prompt": "What is the molecular formula of CH₃COOCH₂CH₂CH₃ (propyl ethanoate)?",
+        "category": "Molecular formulas and carbon counts",
+        "difficulty": "Challenge",
+        "options": [
+          "C₂H₄O₂",
+          "C₃H₆O₂",
+          "C₄H₈O₂",
+          "C₅H₁₀O₂"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-041": {
+        "prompt": "In HCOOCH₃, what is the alkyl part after the oxygen bridge?",
+        "category": "Reading the alkyl part",
+        "difficulty": "Foundation",
+        "options": [
+          "methyl",
+          "ethyl",
+          "propyl",
+          "butyl"
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-042": {
+        "prompt": "In CH₃COOCH₃, what is the alkyl part after the oxygen bridge?",
+        "category": "Reading the alkyl part",
+        "difficulty": "Foundation",
+        "options": [
+          "butyl",
+          "methyl",
+          "ethyl",
+          "propyl"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-043": {
+        "prompt": "In CH₃CH₂COOCH₃, what is the alkyl part after the oxygen bridge?",
+        "category": "Reading the alkyl part",
+        "difficulty": "Foundation",
+        "options": [
+          "propyl",
+          "butyl",
+          "methyl",
+          "ethyl"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-044": {
+        "prompt": "In CH₃CH₂CH₂COOCH₃, what is the alkyl part after the oxygen bridge?",
+        "category": "Reading the alkyl part",
+        "difficulty": "Foundation",
+        "options": [
+          "ethyl",
+          "propyl",
+          "butyl",
+          "methyl"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-045": {
+        "prompt": "In HCOOCH₂CH₃, what is the alkyl part after the oxygen bridge?",
+        "category": "Reading the alkyl part",
+        "difficulty": "Foundation",
+        "options": [
+          "ethyl",
+          "methyl",
+          "propyl",
+          "butyl"
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-046": {
+        "prompt": "In CH₃COOCH₂CH₃, what is the alkyl part after the oxygen bridge?",
+        "category": "Reading the alkyl part",
+        "difficulty": "Foundation",
+        "options": [
+          "butyl",
+          "ethyl",
+          "methyl",
+          "propyl"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-047": {
+        "prompt": "In CH₃CH₂COOCH₂CH₃, what is the alkyl part after the oxygen bridge?",
+        "category": "Reading the alkyl part",
+        "difficulty": "Foundation",
+        "options": [
+          "propyl",
+          "butyl",
+          "ethyl",
+          "methyl"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-048": {
+        "prompt": "In CH₃CH₂CH₂COOCH₂CH₃, what is the alkyl part after the oxygen bridge?",
+        "category": "Reading the alkyl part",
+        "difficulty": "Foundation",
+        "options": [
+          "methyl",
+          "propyl",
+          "butyl",
+          "ethyl"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-049": {
+        "prompt": "In HCOOCH₂CH₂CH₃, what is the alkyl part after the oxygen bridge?",
+        "category": "Reading the alkyl part",
+        "difficulty": "Foundation",
+        "options": [
+          "propyl",
+          "methyl",
+          "ethyl",
+          "butyl"
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-050": {
+        "prompt": "In CH₃COOCH₂CH₂CH₃, what is the alkyl part after the oxygen bridge?",
+        "category": "Reading the alkyl part",
+        "difficulty": "Foundation",
+        "options": [
+          "butyl",
+          "propyl",
+          "methyl",
+          "ethyl"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-051": {
+        "prompt": "In HCOOCH₃, what is the carbonyl-side alkanoate name?",
+        "category": "Reading the alkanoate part",
+        "difficulty": "Foundation",
+        "options": [
+          "propanoate",
+          "butanoate",
+          "methanoate",
+          "ethanoate"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-052": {
+        "prompt": "In CH₃COOCH₃, what is the carbonyl-side alkanoate name?",
+        "category": "Reading the alkanoate part",
+        "difficulty": "Foundation",
+        "options": [
+          "methanoate",
+          "propanoate",
+          "butanoate",
+          "ethanoate"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-053": {
+        "prompt": "In CH₃CH₂COOCH₃, what is the carbonyl-side alkanoate name?",
+        "category": "Reading the alkanoate part",
+        "difficulty": "Foundation",
+        "options": [
+          "propanoate",
+          "methanoate",
+          "ethanoate",
+          "butanoate"
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-054": {
+        "prompt": "In CH₃CH₂CH₂COOCH₃, what is the carbonyl-side alkanoate name?",
+        "category": "Reading the alkanoate part",
+        "difficulty": "Foundation",
+        "options": [
+          "propanoate",
+          "butanoate",
+          "methanoate",
+          "ethanoate"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-055": {
+        "prompt": "In HCOOCH₂CH₃, what is the carbonyl-side alkanoate name?",
+        "category": "Reading the alkanoate part",
+        "difficulty": "Foundation",
+        "options": [
+          "propanoate",
+          "butanoate",
+          "methanoate",
+          "ethanoate"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-056": {
+        "prompt": "In CH₃COOCH₂CH₃, what is the carbonyl-side alkanoate name?",
+        "category": "Reading the alkanoate part",
+        "difficulty": "Foundation",
+        "options": [
+          "methanoate",
+          "propanoate",
+          "butanoate",
+          "ethanoate"
+        ],
+        "answer": 3
+      },
+      "y10-esters-foundations-057": {
+        "prompt": "In CH₃CH₂COOCH₂CH₃, what is the carbonyl-side alkanoate name?",
+        "category": "Reading the alkanoate part",
+        "difficulty": "Foundation",
+        "options": [
+          "propanoate",
+          "methanoate",
+          "ethanoate",
+          "butanoate"
+        ],
+        "answer": 0
+      },
+      "y10-esters-foundations-058": {
+        "prompt": "In CH₃CH₂CH₂COOCH₂CH₃, what is the carbonyl-side alkanoate name?",
+        "category": "Reading the alkanoate part",
+        "difficulty": "Foundation",
+        "options": [
+          "propanoate",
+          "butanoate",
+          "methanoate",
+          "ethanoate"
+        ],
+        "answer": 1
+      },
+      "y10-esters-foundations-059": {
+        "prompt": "In HCOOCH₂CH₂CH₃, what is the carbonyl-side alkanoate name?",
+        "category": "Reading the alkanoate part",
+        "difficulty": "Foundation",
+        "options": [
+          "propanoate",
+          "butanoate",
+          "methanoate",
+          "ethanoate"
+        ],
+        "answer": 2
+      },
+      "y10-esters-foundations-060": {
+        "prompt": "In CH₃COOCH₂CH₂CH₃, what is the carbonyl-side alkanoate name?",
+        "category": "Reading the alkanoate part",
+        "difficulty": "Foundation",
+        "options": [
+          "methanoate",
+          "propanoate",
+          "butanoate",
+          "ethanoate"
+        ],
+        "answer": 3
+      }
+    },
+    "title": "Esters: formulas and naming",
+    "categories": [
+      "Recognising ester structures",
+      "Naming esters",
+      "Writing ester structural formulas",
+      "Molecular formulas and carbon counts",
+      "Reading the alkyl part",
+      "Reading the alkanoate part"
+    ],
+    "signature": "465330fcac09964629bd08270eda1d3dc753e0de9dd637304bae67362f40cf8f"
   },
   "y10-acids-bases": {
     "course": "Year 10 Chemistry",
@@ -15467,126 +16209,6 @@ var QUESTION_BANKS_ = {
         ],
         "answer": 1
       },
-      "y10-organic-051": {
-        "prompt": "Which functional group identifies an alcohol such as ethanol?",
-        "category": "Alcohols carboxylic acids and esters",
-        "difficulty": "Foundation",
-        "options": [
-          "–COOH",
-          "–CONH₂",
-          "–OH outside a carboxyl group",
-          "–COO– between carbon groups"
-        ],
-        "answer": 2
-      },
-      "y10-organic-052": {
-        "prompt": "Which functional group identifies a carboxylic acid?",
-        "category": "Alcohols carboxylic acids and esters",
-        "difficulty": "Foundation",
-        "options": [
-          "A C=C bond only",
-          "–NH₂ only",
-          "A metal ion only",
-          "–COOH"
-        ],
-        "answer": 3
-      },
-      "y10-organic-053": {
-        "prompt": "What is the formula of ethanol?",
-        "category": "Alcohols carboxylic acids and esters",
-        "difficulty": "Application",
-        "options": [
-          "CH₃CH₂OH",
-          "CH₃COOH",
-          "CH₃CONH₂",
-          "CH₂=CH₂"
-        ],
-        "answer": 0
-      },
-      "y10-organic-054": {
-        "prompt": "How is ethanoic acid classified in water?",
-        "category": "Alcohols carboxylic acids and esters",
-        "difficulty": "Application",
-        "options": [
-          "A strong alkali",
-          "A weak acid",
-          "A metal",
-          "A neutral noble gas"
-        ],
-        "answer": 1
-      },
-      "y10-organic-055": {
-        "prompt": "Which reactants form ethyl ethanoate in reversible esterification?",
-        "category": "Alcohols carboxylic acids and esters",
-        "difficulty": "Application",
-        "options": [
-          "Methane and oxygen only",
-          "Ethene and sodium chloride",
-          "Ethanol and ethanoic acid",
-          "Methylamine and sodium hydroxide"
-        ],
-        "answer": 2
-      },
-      "y10-organic-056": {
-        "prompt": "What small molecule forms alongside an ester in acid + alcohol esterification?",
-        "category": "Alcohols carboxylic acids and esters",
-        "difficulty": "Foundation",
-        "options": [
-          "Oxygen",
-          "Hydrogen in every case",
-          "Sodium",
-          "Water"
-        ],
-        "answer": 3
-      },
-      "y10-organic-057": {
-        "prompt": "Which link identifies an ester?",
-        "category": "Alcohols carboxylic acids and esters",
-        "difficulty": "Application",
-        "options": [
-          "–COO–",
-          "–C=C– only",
-          "–NH– only",
-          "–C≡C– only"
-        ],
-        "answer": 0
-      },
-      "y10-organic-058": {
-        "prompt": "Why is a reversible arrow appropriate for standard esterification?",
-        "category": "Alcohols carboxylic acids and esters",
-        "difficulty": "Challenge",
-        "options": [
-          "Every reaction must go irreversibly to 100% ester.",
-          "Products and reactants can interconvert and establish equilibrium.",
-          "Atoms are not conserved.",
-          "A catalyst changes the elements present."
-        ],
-        "answer": 1
-      },
-      "y10-organic-059": {
-        "prompt": "What is the usual role of an acid catalyst in esterification?",
-        "category": "Alcohols carboxylic acids and esters",
-        "difficulty": "Application",
-        "options": [
-          "It supplies every carbon atom in the ester.",
-          "It makes atom balance unnecessary.",
-          "It speeds the reaction pathway without being consumed overall.",
-          "It guarantees the equilibrium yield is 100%."
-        ],
-        "answer": 2
-      },
-      "y10-organic-060": {
-        "prompt": "Which statement about ester odours is most accurate?",
-        "category": "Alcohols carboxylic acids and esters",
-        "difficulty": "Challenge",
-        "options": [
-          "Every ester smells identical.",
-          "Every fruity smell proves a pure ester.",
-          "Esters cannot have odours.",
-          "Many small esters have characteristic fruity odours, but this is not universal or a safe identification method alone."
-        ],
-        "answer": 3
-      },
       "y10-organic-061": {
         "prompt": "Which compound is an amine?",
         "category": "Amines and amides",
@@ -15835,11 +16457,10 @@ var QUESTION_BANKS_ = {
       "Alkanes and alkenes",
       "Cracking and bromine water",
       "Addition polymers",
-      "Alcohols carboxylic acids and esters",
       "Amines and amides",
       "Condensation polymers"
     ],
-    "signature": "23eb38f6ebce849038d0ccd2073ee5d2ff19f62b44184ba6c0c0d11ed1fef435"
+    "signature": "40df637061fb6dfce713cdeecb4639c78b8405963d23b77c5a802ccdde1e54eb"
   },
   "y10-physics-electricity": {
     "course": "Year 10 Physics",

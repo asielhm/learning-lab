@@ -711,7 +711,7 @@
                 {
                   "id": "organic-revision",
                   "title": "Organic Chemistry: revision simulator",
-                  "description": "80 syllabus-aligned questions with explanations, selectable areas and levels, test mode and targeted retries.",
+                  "description": "70 syllabus-aligned questions with explanations, selectable areas and levels, test mode and targeted retries.",
                   "format": "Revision simulator",
                   "duration": "Choose your session",
                   "image": "activities/y10/chemistry/organic-chemistry/cover.svg",
@@ -756,11 +756,20 @@
                 {
                   "id": "alcohols-acids-revision",
                   "title": "Alcohols and carboxylic acids: revision simulator",
-                  "description": "60 section-exclusive questions covering structures, naming, properties, production and reactions, with Practice and Test yourself modes.",
+                  "description": "60 introductory questions on naming, structural and molecular formulas, functional groups and simple comparisons. Practice and Test yourself are separate; no reaction assessment.",
                   "format": "Revision · Alcohols and carboxylic acids",
                   "duration": "Choose your session",
                   "href": "activities/y10/chemistry/organic-chemistry/alcohols-carboxylic-acids/revision.html",
                   "image": "activities/y10/chemistry/organic-chemistry/alcohols-carboxylic-acids/cover.svg"
+                },
+                {
+                  "id": "esters-revision",
+                  "title": "Esters: formulas and naming: revision simulator",
+                  "description": "60 introductory questions on naming, structural and molecular formulas, functional groups and simple comparisons. Practice and Test yourself are separate; no reaction assessment.",
+                  "format": "Revision · Esters: formulas and naming",
+                  "duration": "Choose your session",
+                  "href": "activities/y10/chemistry/organic-chemistry/esters-polyesters/revision.html",
+                  "image": "activities/y10/chemistry/organic-chemistry/esters-polyesters/cover.svg"
                 }
               ]
             }

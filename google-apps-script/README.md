@@ -10,7 +10,7 @@ Every submitted answer has a stable session/ordinal ID. Writes use ScriptLock; r
 
 The browser posts a hidden form to Google and waits for a Google-origin `postMessage` receipt with a random nonce and matching event ID. Only acknowledged answers are removed from the pending queue. Failed deliveries retry after 20 seconds, on reconnect, or manually. Pending records use sessionStorage, not persistent shared-device storage; closing the tab can discard them. Apps Script quotas/availability can delay saves. The dashboard's 50-row pages are filtered server-side; all data stays on Google. Its accuracy metric is total correct answers divided by total answered questions across the selection.
 
-Update `QuestionBank.gs` with `python3 tools/build_google_question_bank.py` after changing any source question bank, then deploy a new Apps Script version. The static website cannot update the owner's Google deployment itself. Current scope is all 25 revision question banks / 1,640 questions. Inline lesson/model checks, practical notebooks, gas-law object explorations, the external Heart Lab and guided GDC practice are not recorded.
+Update `QuestionBank.gs` with `python3 tools/build_google_question_bank.py` after changing any source question bank, then deploy a new Apps Script version. The static website cannot update the owner's Google deployment itself. Current scope is all 26 revision question banks / 1,690 questions. Inline lesson/model checks, practical notebooks, gas-law object explorations, the external Heart Lab and guided GDC practice are not recorded.
 
 Run `node tests/google-records-server.cjs` for backend validation, authentication, scoring, deduplication and partial-write tests against a simulated Apps Script runtime. Run `node tests/google-records-browser.cjs` with a local static server for the browser's identity flow, receipts, retries, queued reloads and mobile UI. These tests cannot replace a final live Google deployment check.
 
@@ -39,7 +39,7 @@ Copy Code.gs, QuestionBank.gs and Dashboard.html and deploy a new version to act
 
 ## All-course release and automatic recording readiness
 
-Use [UPDATE.md](UPDATE.md) or the platform update guide. The download bundle contains the exact current Code.gs, QuestionBank.gs, Dashboard.html and instructions. Existing results, sheet columns and the existing password are preserved. The server bank includes eight Y7 Maths banks (including the original algebra, Algebra II and Statistics), six Y9 Science banks, five Y10 Chemistry banks and six Y10 Physics banks.
+Use [UPDATE.md](UPDATE.md) or the platform update guide. The download bundle contains the exact current Code.gs, QuestionBank.gs, Dashboard.html and instructions. Existing results, sheet columns and the existing password are preserved. The server bank includes eight Y7 Maths banks (including the original algebra, Algebra II and Statistics), six Y9 Science banks, six Y10 Chemistry banks and six Y10 Physics banks.
 
 Run `python3 tools/build_google_question_bank.py` after editing any bank. It writes the full scoring source, public `assets/records/banks.json` and a reproducible update ZIP. A SHA-256 fingerprint covers each course and its canonical question IDs, prompts, categories, difficulty, options and answers. Changes to questions therefore require matching static and Google versions.
 
@@ -47,7 +47,7 @@ A GET with action=capabilities and a valid random nonce returns protocol-3 publi
 
 Authenticated results include complete class choices, all course/topic choices from the bank catalogue plus historical tests, and full-selection topic summaries. Class filtering uses the same OR-within / AND-between semantics as the existing menus. Accuracy is weighted by question count. Topic labels are human-readable; underlying stable topic IDs remain in the sheet. Choices and rows are removed from the UI on logout; every read remains protected by the existing teacher token.
 
-Local server/browser checks cover all 25 banks, identity requirements, recording gates, old/stale deployment fallback, record receipts, session repair and aggregation without live writes. A live test after the owner publishes the Google version remains necessary to verify Google authorisation, spreadsheet access and quotas.
+Local server/browser checks cover all 26 banks, identity requirements, recording gates, old/stale deployment fallback, record receipts, session repair and aggregation without live writes. A live test after the owner publishes the Google version remains necessary to verify Google authorisation, spreadsheet access and quotas.
 
 ## Recorded question games
 
@@ -84,3 +84,9 @@ collected. First/final answers include the prompt so variant changes after a
 worked example remain understandable. Hints and worked-example use cap stars at
 one; full rewards require a subsequent fresh answer. Portraits and hero names
 are local, separate from the required student name/class/teacher recording form.
+
+The alcohol/acid and ester introductory simulators have 60 questions each, with
+distinct topics. Alcohol/acid replacement questions use new foundations IDs to
+keep historical records unambiguous. The general organic bank has 70 questions.
+After a bank change the owner redeploys the Google project; matching signatures
+protect recording from a stale web or Google version.
