@@ -1,0 +1,354 @@
+{
+  "pages": [
+    {
+      "path": "activities/oaf/electromagnetismo/electricidad/index.html",
+      "title": "Cargas, campos y circuitos | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaf/electromagnetismo/magnetismo/index.html",
+      "title": "Magnetismo, inducción y tecnologías | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaf/herramientas/medicion/index.html",
+      "title": "Medir, graficar y argumentar | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaf/mecanica/cinematica/index.html",
+      "title": "Movimientos y encuentros | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaf/mecanica/dinamica/index.html",
+      "title": "Fuerzas, rozamiento y planos | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaf/mecanica/energia-choques/index.html",
+      "title": "Energía, trabajo y cantidad de movimiento | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaf/mecanica/fluidos/index.html",
+      "title": "Fluidos: presión, empuje y flujo | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaf/mecanica/rotacion-gravitacion/index.html",
+      "title": "Rotación, gravitación y relatividad | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaf/ondas/ondas-sonido/index.html",
+      "title": "Ondas, sonido y superposición | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaf/optica-materia/optica/index.html",
+      "title": "Luz, imágenes e instrumentos | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaf/optica-materia/radiacion-materia/index.html",
+      "title": "Fotones, espectros y núcleo | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaf/termica/calor/index.html",
+      "title": "Temperatura, calor y cambios de estado | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaf/termica/termodinamica/index.html",
+      "title": "Gases, trabajo y máquinas térmicas | OAF · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaq/nivel-1/serie-1/index.html",
+      "title": "Nivel 1 · Serie 1: Gases, soluciones y reactivo limitante | OAQ · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaq/nivel-1/serie-2/index.html",
+      "title": "Nivel 1 · Serie 2: Enlace, geometría e interacciones | OAQ · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaq/nivel-1/serie-3/index.html",
+      "title": "Nivel 1 · Serie 3: Energía y neutralización | OAQ · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaq/nivel-1/serie-4/index.html",
+      "title": "Nivel 1 · Serie 4: Redox, electrólisis y pH | OAQ · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaq/nivel-2/serie-1/index.html",
+      "title": "Nivel 2 · Serie 1: Fases, idealidad y propiedades coligativas | OAQ · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaq/nivel-2/serie-2/index.html",
+      "title": "Nivel 2 · Serie 2: Estructura cuántica y enlace | OAQ · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaq/nivel-2/serie-3/index.html",
+      "title": "Nivel 2 · Serie 3: Termodinámica y cinética | OAQ · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaq/nivel-2/serie-4/index.html",
+      "title": "Nivel 2 · Serie 4: Equilibrios químicos y electroquímicos | OAQ · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaq/nivel-inicial/serie-1/index.html",
+      "title": "Nivel Inicial · Serie 1: Materia, sistemas y átomos | OAQ · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaq/nivel-inicial/serie-2/index.html",
+      "title": "Nivel Inicial · Serie 2: Fórmulas, nombres y ecuaciones | OAQ · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaq/nivel-inicial/serie-3/index.html",
+      "title": "Nivel Inicial · Serie 3: Mol, composición y gases | OAQ · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/oaq/nivel-inicial/serie-4/index.html",
+      "title": "Nivel Inicial · Serie 4: Soluciones y estequiometría directa | OAQ · Learning Lab by Asiel",
+      "language": "es"
+    },
+    {
+      "path": "activities/y10/chemistry/acids-and-bases/index.html",
+      "title": "Acids and Bases | Y10 Chemistry | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/chemistry/acids-and-bases/titration-3d.html",
+      "title": "3D Vinegar Titration | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/chemistry/metals/index.html",
+      "title": "Metals | Y10 Chemistry | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/chemistry/organic-chemistry/alcohols-carboxylic-acids/index.html",
+      "title": "Alcohols and carboxylic acids | Y10 Chemistry | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/chemistry/organic-chemistry/amines-amides-polyamides/index.html",
+      "title": "Amines, amides and polyamides | Y10 Chemistry | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/chemistry/organic-chemistry/esters-polyesters/index.html",
+      "title": "Esters and polyesters | Y10 Chemistry | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/chemistry/organic-chemistry/index.html",
+      "title": "Organic Chemistry | Y10 Chemistry | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/chemistry/redox/index.html",
+      "title": "Redox | Y10 Chemistry | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/physics/dynamics/index.html",
+      "title": "Forces and dynamics | Y10 Physics | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/physics/electricity/index.html",
+      "title": "Electricity and electrostatics | Y10 Physics | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/physics/kinematics/index.html",
+      "title": "Motion and projectiles | Y10 Physics | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/physics/optics/index.html",
+      "title": "Optics and cameras | Y10 Physics | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/physics/thermal/index.html",
+      "title": "Thermal physics | Y10 Physics | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y10/physics/waves/index.html",
+      "title": "Waves and sound | Y10 Physics | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y12/maths/calculus/index.html",
+      "title": "Calculus | Y12 IB Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y12/maths/essentials/index.html",
+      "title": "Calculator essentials | Y12 IB Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y12/maths/functions/index.html",
+      "title": "Functions | Y12 IB Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y12/maths/geometry-and-trigonometry/index.html",
+      "title": "Geometry and trigonometry | Y12 IB Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y12/maths/number-and-algebra/index.html",
+      "title": "Number and algebra | Y12 IB Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y12/maths/statistics-and-probability/index.html",
+      "title": "Statistics and probability | Y12 IB Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y7/maths/algebra/index.html",
+      "title": "Algebra Lab | Year 7 Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y7/maths/algebra-i/index.html",
+      "title": "Algebra I | Y7 Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y7/maths/algebra-ii/index.html",
+      "title": "Algebra II | Y7 Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y7/maths/geometry-i/index.html",
+      "title": "Geometry I | Y7 Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y7/maths/numbers-i/index.html",
+      "title": "Numbers I | Y7 Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y7/maths/numbers-ii/index.html",
+      "title": "Numbers II | Y7 Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y7/maths/numbers-iii/index.html",
+      "title": "Numbers III | Y7 Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y7/maths/statistics/index.html",
+      "title": "Statistics | Y7 Maths | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/blood-vessels/index.html",
+      "title": "Inside your blood vessels | Y9 Science | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/breathing-system/index.html",
+      "title": "Breathing Lab | Year 9 Science",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/circulatory-system/index.html",
+      "title": "Heart Lab | Year 9 Science",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/electricity/circuits/index.html",
+      "title": "Electric circuits | Y9 Electricity | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/electricity/index.html",
+      "title": "Electricity | Y9 Electricity | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/electricity/simulators/construction.html",
+      "title": "Circuit Construction Studio | Y9 Science | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/electricity/simulators/ohms-law.html",
+      "title": "Build an Ohm’s law circuit | Y9 Electricity | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/electricity/simulators/pizza.html",
+      "title": "The Pizza Circuit | Y9 Electricity | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/electricity/simulators/resistance.html",
+      "title": "The Resistance Run | Y9 Electricity | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/electricity/simulators/wire-resistance.html",
+      "title": "Inside a resistance wire | Y9 Electricity | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/electricity/static/index.html",
+      "title": "Static electricity and charge | Y9 Electricity | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/gas-laws/examples/balloon.html",
+      "title": "Balloon simulation | Y9 Gas laws | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/gas-laws/examples/barometer.html",
+      "title": "Mercury barometer | Y9 Gas laws | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/gas-laws/examples/syringe-balloon.html",
+      "title": "Syringe and balloon simulation | Y9 Gas laws | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/gas-laws/examples/syringe.html",
+      "title": "Syringe simulation | Y9 Gas laws | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/gas-laws/examples/tyre.html",
+      "title": "Tyre simulation | Y9 Gas laws | Learning Lab by Asiel",
+      "language": "en"
+    },
+    {
+      "path": "activities/y9/science/gas-laws/index.html",
+      "title": "Gas Laws Lab | Y9 Science | Learning Lab by Asiel",
+      "language": "en"
+    }
+  ]
+}

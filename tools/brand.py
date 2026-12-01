@@ -68,5 +68,7 @@ def apply_branding():
   if new!=old:path.write_text(new);count+=1
  dashboard=ROOT/'google-apps-script/Dashboard.html';old=dashboard.read_text();new=copyright_html(brand_html(old,dashboard=True),'google-apps-script/Dashboard.html',dashboard=True)
  if new!=old:dashboard.write_text(new);count+=1
+ from build_learning_journeys import apply_journeys
+ apply_journeys()
  return count
 if __name__=='__main__':print(f'Branded {apply_branding()} pages with Learning Lab by Asiel.')

@@ -1,0 +1,58 @@
+/* Only the mounted reader hides content. Source notes stay readable without JS. */
+[data-journey-hidden]{display:none!important}
+.ll-notes .book-page[hidden],.ll-notes [data-lesson][hidden]{display:block!important}
+body.ll-journey{--journey-ink:#173e45;--journey-accent:#ca541e;--journey-line:#d6e3e1;--journey-soft:#edf5f3;background:#f5f7f4}
+.ll-journey main{padding-bottom:24px!important;min-height:70vh}
+.journey-header,.journey-footer{font-family:Inter,system-ui,sans-serif;color:var(--journey-ink);box-sizing:border-box;grid-column:1/-1;max-width:none}
+.journey-header{background:#fff;border:1px solid var(--journey-line);border-radius:18px;padding:14px 22px;margin:12px 0 22px;box-shadow:0 6px 24px #173e4507}
+.journey-topline{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:14px}
+.journey-course{margin:0;font-size:12px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:#41676c;max-width:65ch}
+.journey-index{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;flex-shrink:0}
+.journey-index select{font:inherit;font-size:13px;max-width:350px;width:300px;padding:10px 30px 10px 12px;background:#f7faf9;border:1px solid #b7cdca;border-radius:8px;color:#173e45;min-height:42px}
+.journey-heading{display:flex;align-items:flex-start;gap:14px}
+.journey-number{display:grid;place-items:center;min-width:48px;height:48px;border-radius:12px;background:#173e45;color:#fff;font-size:23px;font-weight:800;font-variant-numeric:tabular-nums}
+.journey-heading h1{font-size:clamp(24px,2.4vw,34px)!important;letter-spacing:-.025em!important;line-height:1.18!important;margin:0!important;color:#173e45!important;font-family:inherit!important;max-width:36ch}
+.journey-heading h1:focus{outline:none}
+.journey-heading h1:focus-visible{outline:3px solid #d46c31;outline-offset:5px}
+.journey-stage-label{display:block;font-size:11px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:#a34319;margin:0 0 6px}
+.journey-track{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.journey-track button{font:inherit;font-size:12px;font-weight:700;border:0;border-radius:6px;padding:7px 11px;color:#526e71;background:#f1f5f4;cursor:pointer}
+.journey-track button[aria-current=step]{background:#dceee9;color:#174e43;box-shadow:inset 0 -2px #378171}
+.journey-meter{height:4px;border:0;border-radius:8px;width:100%;display:block;margin:12px 0 6px;accent-color:#328371;background:#e6eeeb}
+.journey-meter::-webkit-progress-bar{background:#e6eeeb;border-radius:8px}.journey-meter::-webkit-progress-value{background:#328371;border-radius:8px}
+.journey-status{font-size:12px;color:#536e72;margin:0!important;line-height:1.5}
+.journey-footer{position:sticky;bottom:12px;z-index:35;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 20px;margin:28px 0 10px;background:#fffefcf5;border:1px solid #c5d7d2;border-radius:14px;box-shadow:0 8px 34px #173e451a;backdrop-filter:blur(12px)}
+.journey-next-preview{font-size:12px;color:#536c6e;line-height:1.4;margin:0;flex:1;text-align:right;max-width:50ch}.journey-next-preview b{display:block;color:#264c51;font-size:13px}
+.journey-btn{font:inherit;font-size:14px;font-weight:750;display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:9px;min-height:46px;padding:10px 22px;cursor:pointer;border:1px solid #aac5bf;text-decoration:none!important;color:#244e52!important;background:#fff;white-space:nowrap}
+.journey-btn-primary{background:#bc4b18;color:white!important;border-color:#bc4b18;min-width:156px;box-shadow:0 3px 0 #843413}
+.journey-btn:hover{filter:brightness(.96)}.journey-btn:focus-visible,.journey-index select:focus-visible,.journey-track button:focus-visible{outline:3px solid #d4783f;outline-offset:4px}.journey-btn:disabled{opacity:.4;cursor:default}
+.ll-journey .learn-first,.ll-journey #class-reading,.ll-journey #estudiar{margin:0!important;box-shadow:none}
+.ll-journey .reading-topic{margin:0!important;max-width:none}.ll-journey .reading-introduction{margin:0!important}
+.ll-journey .reading-topic>summary{display:none}
+.ll-journey .book-page>h2,.ll-journey .unit-hero h1,.ll-journey .chem-hero h1,.ll-journey .physics-hero h1,.ll-journey .gdc-topic-hero h1,.ll-journey .hero h1,.ll-journey .unit-heading h1,.ll-journey .example-heading h1{display:none}
+.ll-journey .book-layout,.ll-journey .study-layout{display:block!important}.ll-journey .book-pages,.ll-journey #lesson-content{min-width:0}
+.ll-journey .book-page{max-width:none!important;margin:0!important}.ll-journey .book-page-label{display:none}
+.ll-journey [data-journey-grid]{grid-template-columns:minmax(0,1fr)!important;max-width:1100px;margin-inline:auto}
+.ll-journey [data-journey-grid]>.lesson,.ll-journey [data-journey-grid]>.study-card{max-width:none}
+.ll-journey .reading-topic-body,.ll-journey .class-reading-grid{align-items:start}
+.ll-journey .unit-hero h1,.ll-journey .chem-hero h1,.ll-journey .physics-hero h1,.ll-journey .gdc-topic-hero h1,.ll-journey .hero h1,.ll-journey .gas-intro h1,.ll-journey .unit-heading h1,.ll-journey .intro h1{font-size:36px}
+.ll-journey .unit-hero,.ll-journey .chem-hero,.ll-journey .physics-hero,.ll-journey .gdc-topic-hero,.ll-journey .hero{margin-top:0}
+.ll-journey [data-journey-focus] {scroll-margin-top:20px}
+.journey-print{font-size:12px;color:#536e72;margin:0 0 12px;text-align:right}.journey-print a{color:#315c61}
+@media(min-width:1000px){
+ main[data-journey-kind=investigate] .journey-header{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;padding:12px 20px}
+ main[data-journey-kind=investigate] .journey-topline{grid-column:2;grid-row:1;margin:0}
+ main[data-journey-kind=investigate] .journey-heading{grid-column:1;grid-row:1;align-items:center}
+ main[data-journey-kind=investigate] .journey-heading h1{font-size:25px!important}
+ main[data-journey-kind=investigate] .journey-number{min-width:40px;height:40px;font-size:20px}
+ main[data-journey-kind=investigate] .journey-course,main[data-journey-kind=investigate] .journey-track,main[data-journey-kind=investigate] .journey-meter,main[data-journey-kind=investigate] .journey-status{display:none}
+ main[data-journey-kind=investigate]>.investigation-chooser{display:flex;align-items:center;gap:20px;padding:12px 18px;margin-bottom:18px}
+ main[data-journey-kind=investigate]>.investigation-chooser .section-heading{margin:0;white-space:nowrap}
+ main[data-journey-kind=investigate]>.investigation-chooser .section-heading h2{font-size:16px;letter-spacing:0}
+ main[data-journey-kind=investigate]>.investigation-chooser .section-number,main[data-journey-kind=investigate]>.investigation-chooser .section-note,main[data-journey-kind=investigate] #investigation-hint{display:none}
+ main[data-journey-kind=investigate]>.investigation-chooser .investigation-picker{flex:1;margin:0}
+ main[data-journey-kind=investigate] .workbench:not(.expanded-bench) .bench-header{padding:12px 20px}
+ main[data-journey-kind=investigate] .workbench:not(.expanded-bench) .bench-header h2{display:none}
+}
+@media(max-width:800px){.journey-header{padding:16px}.journey-topline{align-items:stretch;flex-direction:column;gap:12px}.journey-index select{max-width:100%;width:100%;flex:1;min-width:0}.journey-index{width:100%}.journey-footer{gap:12px;padding:12px;bottom:6px}.journey-next-preview{display:none}.journey-btn{padding:10px 16px;min-width:0}.journey-heading h1{font-size:24px!important}}
+@media print{[data-journey-hidden]{display:revert!important}.book-page[hidden],[data-lesson][hidden]{display:block!important}.journey-header,.journey-footer,.journey-print{display:none!important}}
